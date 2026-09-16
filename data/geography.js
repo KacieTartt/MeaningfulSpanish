@@ -308,7 +308,7 @@ const geographyData = [
   {
     id: "geo-035",
     type: "fillBlank",
-    prompt: "Tu grupo familiar de WhatsApp está debatiendo geografía otra vez. ¿Cuál es la capital de México? (Escribe la respuesta completa.)",
+    prompt: "Tu grupo familiar de WhatsApp está debatiendo geografía otra vez. ¿Cuál es la capital de México?",
     answers: ["Ciudad de México", "Ciudad de Mexico", "CDMX"],
     explanation: "Ciudad de México.",
   },
