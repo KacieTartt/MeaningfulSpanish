@@ -5,7 +5,7 @@ const FeedbackBank = {
     "¡Órale! Nailed it.",
     "Correcto. Your Spanish professor is shedding a single proud tear.",
     "Yes! That's the one. Put it on your resume.",
-    "Perfecto. You just out-conjugated MindTap.",
+    "Perfecto. You out-conjugated your 8 a.m. self.",
     "That's right — go treat yourself to a Takis break.",
     "¡Exacto! You're built different (grammatically speaking).",
     "Correct. The group project could never.",
@@ -84,7 +84,7 @@ function burstConfetti() {
 
 const GradeReactions = [
   { min: 0.9, grade: "A+", msg: "Straight vibes, no notes. You could teach this section." },
-  { min: 0.75, grade: "A-", msg: "Very solid. MindTap wishes it could see numbers like these." },
+  { min: 0.75, grade: "A-", msg: "Very solid. That score can go straight on the fridge." },
   { min: 0.6, grade: "B", msg: "Good showing. A little more review and this is locked in." },
   { min: 0.4, grade: "C+", msg: "Progress, not perfection. Hit retry on the missed ones." },
   { min: 0, grade: "Bless your heart", msg: "Rough round — but that's what retry is for. No shade, no stress." },
