@@ -132,7 +132,11 @@ function renderMatching(item, container, onAnswered) {
         selectedLeft = { chip, idx: obj.idx };
       } else {
         if (!selectedLeft) return;
-        if (selectedLeft.idx === obj.idx) {
+        /* Compare the answer TEXT, not the pair index: several pairs may share
+           the same right-hand answer (five nouns, one "la"; five time markers,
+           one "Preterite"). Index comparison rejected a correct chip whenever
+           the shuffle put an identical-looking chip from another pair first. */
+        if (item.pairs[selectedLeft.idx].right === obj.text) {
           selectedLeft.chip.classList.add("matched");
           chip.classList.add("matched");
           selectedLeft.chip.disabled = true;

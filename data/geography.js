@@ -53,7 +53,7 @@ const geographyData = [
       { left: "Bolivia", right: "La Paz" },
       { left: "Guinea Ecuatorial", right: "Malabo" },
     ],
-    explanation: "The last stretch of South America, plus Guinea Ecuatorial — the one Spanish-speaking country that isn't in the Americas or Europe.",
+    explanation: "The last stretch of South America, plus Guinea Ecuatorial — the one Spanish-speaking country that isn't in the Americas or Europe. Bolivia has two capitals: La Paz is the seat of government, Sucre the constitutional capital (see the two questions on this later in the set).",
   },
   {
     id: "geo-005",
@@ -309,7 +309,7 @@ const geographyData = [
     id: "geo-035",
     type: "fillBlank",
     prompt: "Tu grupo familiar de WhatsApp está debatiendo geografía otra vez. ¿Cuál es la capital de México? (Escribe la respuesta completa.)",
-    answers: ["Ciudad de México"],
+    answers: ["Ciudad de México", "Ciudad de Mexico", "CDMX"],
     explanation: "Ciudad de México.",
   },
   {
@@ -330,7 +330,7 @@ const geographyData = [
     id: "geo-038",
     type: "fillBlank",
     prompt: "¿Cuál es la capital de Colombia?",
-    answers: ["Bogotá"],
+    answers: ["Bogotá", "Bogota"],
     explanation: "Bogotá.",
   },
   {
@@ -344,7 +344,7 @@ const geographyData = [
     id: "geo-040",
     type: "fillBlank",
     prompt: "¿Cuál es la capital de Cuba?",
-    answers: ["La Habana"],
+    answers: ["La Habana", "Habana"],
     explanation: "La Habana (Havana).",
   },
   {
@@ -365,7 +365,7 @@ const geographyData = [
     id: "geo-043",
     type: "fillBlank",
     prompt: "¿Cuál es la capital de Panamá?",
-    answers: ["Ciudad de Panamá"],
+    answers: ["Ciudad de Panamá", "Ciudad de Panama"],
     explanation: "Ciudad de Panamá.",
   },
   {

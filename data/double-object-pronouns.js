@@ -45,10 +45,10 @@ const doubleObjectPronounsData = [
   {
     id: "dobp-006",
     type: "reorder",
-    prompt: "Tu amigo quiere que le expliques la tarea ahora mismo. Dile que sí, con un mandato afirmativo usando 'explicar': 'Explícaselo ahora mismo.'",
-    tokens: ["Explícaselo", "ahora", "mismo"],
-    acceptedAnswers: [["Explícaselo", "ahora", "mismo"]],
-    explanation: "Affirmative commands attach both pronouns to the end, plus an accent: explica + se + lo → explícaselo.",
+    prompt: "Tu amigo quiere que le expliques la tarea ahora mismo. Dile que sí, con un mandato afirmativo usando 'explicar': 'Explícasela ahora mismo.'",
+    tokens: ["Explícasela", "ahora", "mismo"],
+    acceptedAnswers: [["Explícasela", "ahora", "mismo"]],
+    explanation: "Affirmative commands attach both pronouns to the end, plus an accent: explica + se + la → explícasela ('la' = la tarea).",
   },
   {
     id: "dobp-007",
