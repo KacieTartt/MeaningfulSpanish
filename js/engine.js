@@ -52,38 +52,21 @@ function renderFillBlank(item, container, onAnswered) {
     return s.trim().toLowerCase().replace(/\s+/g, " ");
   }
 
-  function deaccent(s) {
-    return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-  }
-
   function check() {
     if (input.disabled) return;
     const userVal = input.value;
     const user = normalize(userVal);
-    let isCorrect = item.answers.some((a) => normalize(a) === user);
-    let note = "";
-    /* Items that opt in (proper nouns, where no other Spanish word differs only
-       by the accent) accept an unaccented spelling rather than failing a student
-       who knows the answer but can't type á. They are still shown the accent.
-       Conjugation items never opt in: there "llegue" is the subjunctive, not a
-       typo for "llegué". */
-    if (!isCorrect && item.acceptUnaccented) {
-      const hit = item.answers.find((a) => deaccent(normalize(a)) === deaccent(user));
-      if (hit) {
-        isCorrect = true;
-        /* The explanation already prints the properly accented spelling, so the
-           note flags the accent rather than repeating the word. */
-        note = " <strong>Watch the accent</strong> — it's part of the spelling.";
-      }
-    }
+    /* Accents count. An answer spelled without them is wrong, here and
+       everywhere else: the accent is part of the word, and in the conjugation
+       sections dropping it usually produces a different form outright. */
+    const isCorrect = item.answers.some((a) => normalize(a) === user);
     input.disabled = true;
     checkBtn.disabled = true;
     /* Some explanations (the geography ones) are just the answer itself, which
        made a wrong answer read "Bogotá. Correct answer: Bogotá." */
     const alreadyStated = (item.explanation || "").indexOf(item.answers[0]) !== -1;
-    const extra = isCorrect
-      ? note
-      : alreadyStated
+    const extra =
+      isCorrect || alreadyStated
         ? ""
         : ` Correct answer: <strong>${escapeHtml(item.answers[0])}</strong>.`;
     showFeedback(feedbackEl, isCorrect, item.explanation + extra, container);
