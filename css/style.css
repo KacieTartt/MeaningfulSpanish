@@ -1,17 +1,25 @@
 /* Meaningful Spanish — shared design system */
 
 :root {
+  color-scheme: light dark;
   --bg: #fdf6ec;
   --bg-card: #ffffff;
   --ink: #241d1a;
   --ink-soft: #5c5049;
   --accent: #ff5d5d;
-  --accent-dark: #d63f3f;
+  --accent-dark: #b32c2c;
   --accent2: #3d5af1;
   --accent3: #ffb703;
-  --good: #1f9d55;
+  /* Link text is split from --accent2 (button fills) so each can be tuned for
+     contrast independently — white-on-blue and blue-on-bg want different blues. */
+  --link: #3d5af1;
+  /* Ink for text sitting on a bright fill (amber badge, coral active tab).
+     Deliberately NOT overridden in dark mode: the fill stays bright, so the
+     text on it must stay dark. */
+  --on-bright: #241d1a;
+  --good: #146c39;
   --good-bg: #e6f8ec;
-  --bad: #e0334f;
+  --bad: #b81236;
   --bad-bg: #fdeaee;
   --border: #241d1a;
   --radius: 18px;
@@ -30,7 +38,11 @@
     --border: #f6efe6;
     --shadow: 6px 6px 0 #000;
     --shadow-sm: 3px 3px 0 #000;
+    --accent-dark: #ff8f85;
+    --link: #7e93ff;
+    --good: #4fd07f;
     --good-bg: #12331f;
+    --bad: #ff8fa3;
     --bad-bg: #3a1620;
   }
 }
@@ -59,7 +71,7 @@ h1, h2, h3, .display {
   letter-spacing: -0.01em;
 }
 
-a { color: var(--accent2); }
+a { color: var(--link); }
 
 .wrap {
   width: 100%;
@@ -162,7 +174,7 @@ a { color: var(--accent2); }
   border-radius: 999px;
   border: 2px solid var(--border);
   background: var(--accent3);
-  color: var(--ink);
+  color: var(--on-bright);
 }
 .badge.done { background: var(--good-bg); color: var(--good); border-color: var(--good); }
 
@@ -199,7 +211,7 @@ a { color: var(--accent2); }
   transition: transform .12s ease;
 }
 .tab-btn:hover { transform: translate(-2px,-2px); }
-.tab-btn.active { background: var(--accent); color: #fff; }
+.tab-btn.active { background: var(--accent); color: var(--on-bright); }
 
 .panel { display: none; }
 .panel.active { display: block; }
@@ -298,12 +310,13 @@ a { color: var(--accent2); }
   border-radius: 12px;
   padding: 12px 14px;
   background: var(--bg-card);
+  color: var(--ink);
   cursor: pointer;
   font-weight: 700;
   box-shadow: var(--shadow-sm);
   transition: transform .1s ease;
 }
-.match-chip.selected { background: var(--accent3); }
+.match-chip.selected { background: var(--accent3); color: var(--on-bright); }
 .match-chip.matched { background: var(--good-bg); border-color: var(--good); cursor: default; }
 .match-chip.wrong-flash { background: var(--bad-bg); border-color: var(--bad); }
 
@@ -330,13 +343,14 @@ a { color: var(--accent2); }
   border-radius: 10px;
   padding: 8px 14px;
   background: var(--bg-card);
+  color: var(--ink);
   font-weight: 800;
   cursor: pointer;
   box-shadow: var(--shadow-sm);
   transition: transform .1s ease;
 }
 .token-chip:hover { transform: translate(-2px,-2px); }
-.token-chip.placed { background: var(--accent3); }
+.token-chip.placed { background: var(--accent3); color: var(--on-bright); }
 
 /* Feedback banner */
 .feedback {

@@ -283,10 +283,10 @@ const preteriteData = [
   {
     id: "pret-040",
     type: "multipleChoice",
-    prompt: "El cocinero de la cafetería (freír) el mismo pollo tres veces esta semana, según los rumores del campus:",
-    choices: ["El cocinero frió el mismo pollo tres veces.", "El cocinero freyó el mismo pollo tres veces.", "El cocinero freió el mismo pollo tres veces."],
+    prompt: "El cocinero de la cafetería (freír) el mismo pollo tres veces la semana pasada, según los rumores del campus:",
+    choices: ["El cocinero frio el mismo pollo tres veces.", "El cocinero freyó el mismo pollo tres veces.", "El cocinero freió el mismo pollo tres veces."],
     correctIndex: 0,
-    explanation: "'Freír' behaves like 'reír': the él/ella form loses a vowel — frió, not freyó or freió.",
+    explanation: "'Freír' behaves like 'reír': the él/ella form loses a vowel — frio, not freyó or freió. Note the spelling: 'frio' takes no written accent, because -io counts as a single syllable for accentuation (same as rio, dio, vio, fue).",
   },
   {
     id: "pret-041",
