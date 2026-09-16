@@ -309,7 +309,8 @@ const geographyData = [
     id: "geo-035",
     type: "fillBlank",
     prompt: "Tu grupo familiar de WhatsApp está debatiendo geografía otra vez. ¿Cuál es la capital de México?",
-    answers: ["Ciudad de México", "Ciudad de Mexico", "CDMX"],
+    answers: ["Ciudad de México", "CDMX"],
+    acceptUnaccented: true,
     explanation: "Ciudad de México.",
   },
   {
@@ -330,7 +331,8 @@ const geographyData = [
     id: "geo-038",
     type: "fillBlank",
     prompt: "¿Cuál es la capital de Colombia?",
-    answers: ["Bogotá", "Bogota"],
+    answers: ["Bogotá"],
+    acceptUnaccented: true,
     explanation: "Bogotá.",
   },
   {
@@ -365,7 +367,8 @@ const geographyData = [
     id: "geo-043",
     type: "fillBlank",
     prompt: "¿Cuál es la capital de Panamá?",
-    answers: ["Ciudad de Panamá", "Ciudad de Panama"],
+    answers: ["Ciudad de Panamá"],
+    acceptUnaccented: true,
     explanation: "Ciudad de Panamá.",
   },
   {
