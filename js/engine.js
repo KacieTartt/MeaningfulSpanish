@@ -89,16 +89,22 @@ function renderMultipleChoice(item, container, onAnswered) {
   const feedbackEl = container.querySelector(".feedback");
   let answered = false;
 
-  item.choices.forEach((choice, i) => {
+  /* Shuffle the options on every render. The original sections stored the right
+     answer first almost every time, so "always pick A" scored near 100%. */
+  const order = shuffle(item.choices.map((_, i) => i));
+  order.forEach((i) => {
+    const choice = item.choices[i];
     const btn = document.createElement("button");
     btn.className = "choice-btn";
     btn.textContent = choice;
+    btn.dataset.idx = i;
     btn.addEventListener("click", () => {
       if (answered) return;
       answered = true;
       const isCorrect = i === item.correctIndex;
-      Array.from(list.children).forEach((b, j) => {
+      Array.from(list.children).forEach((b) => {
         b.disabled = true;
+        const j = Number(b.dataset.idx);
         if (j === item.correctIndex) b.classList.add("correct");
         else if (j === i) b.classList.add("incorrect");
       });

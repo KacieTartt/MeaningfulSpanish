@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Meaningful Spanish</title>
 <meta name="description" content="Spanish grammar review, minus the soul-crushing homework platform.">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261209">
 </head>
 <body>
 <header class="topbar">
@@ -14,10 +14,11 @@
 <main class="wrap">
   <div class="hero">
     <h1>Grammar review that doesn't feel like punishment.</h1>
-    <p>Twelve concepts, real practice, instant (occasionally dramatic) feedback. Pick a section, take the drill, take the quiz, retry what you missed. No accounts, no stress, nothing to buy.</p>
+    <p>Twenty-two sections of real practice, instant (occasionally dramatic) feedback. Pick a section, take the drill, take the quiz, retry what you missed. No accounts, no stress, nothing to buy.</p>
   </div>
 
-  <div class="card-grid" id="card-grid">
+  <h2 class="group-head">Gramática</h2>
+  <div class="card-grid">
     <a class="card" data-section="preterite" href="sections/preterite.html">
       <span class="emoji">⏱️</span>
       <h3>Pretérito</h3>
@@ -68,6 +69,64 @@
       <h3>Indefinidas y Negativas</h3>
       <p>Nada, nadie, nunca, tampoco — where the double negative is the rule, not the red flag.</p>
     </a>
+    <a class="card" data-section="demonstratives" href="sections/demonstratives.html">
+      <span class="emoji">👉</span>
+      <h3>Los Demostrativos</h3>
+      <p>Este, ese, aquel — three distances, not two. Plus esto/eso/aquello for the mystery stuff.</p>
+    </a>
+    <a class="card" data-section="possessives" href="sections/possessives.html">
+      <span class="emoji">🫴</span>
+      <h3>Los Posesivos</h3>
+      <p>Mi casa vs. la mía — and why it's la suya even when it's HIS.</p>
+    </a>
+    <a class="card" data-section="prepositional-pronouns" href="sections/prepositional-pronouns.html">
+      <span class="emoji">🎁</span>
+      <h3>Pronombres Preposicionales</h3>
+      <p>Para mí, para ti, conmigo, contigo — and entre tú y yo.</p>
+    </a>
+    <a class="card" data-section="comparatives" href="sections/comparatives.html">
+      <span class="emoji">⚖️</span>
+      <h3>Comparativos</h3>
+      <p>Más… que, tan… como, mejor/peor, and -ísimo for when it's just SO much.</p>
+    </a>
+  </div>
+
+  <h2 class="group-head">Vocabulario</h2>
+  <div class="card-grid">
+    <a class="card" data-section="vocab-l6-compras" href="sections/vocab-l6-compras.html">
+      <span class="emoji">🛍️</span>
+      <h3>De compras</h3>
+      <p>Lección 6 — clothes, colors, the mall, and spending money you don't have.</p>
+    </a>
+    <a class="card" data-section="vocab-l7-celebraciones" href="sections/vocab-l7-celebraciones.html">
+      <span class="emoji">🎉</span>
+      <h3>Las celebraciones</h3>
+      <p>Lección 7 — bodas, cumpleaños, quinceañeras, pavo relleno.</p>
+    </a>
+    <a class="card" data-section="vocab-l8-comida" href="sections/vocab-l8-comida.html">
+      <span class="emoji">🌮</span>
+      <h3>La comida</h3>
+      <p>Lección 8 — breakfast to dessert, and why una torta can be a sandwich.</p>
+    </a>
+    <a class="card" data-section="vocab-l9-vida-diaria" href="sections/vocab-l9-vida-diaria.html">
+      <span class="emoji">🪥</span>
+      <h3>La vida diaria</h3>
+      <p>Lección 9 — the morning routine and the snooze button in between.</p>
+    </a>
+    <a class="card" data-section="vocab-l10-salud" href="sections/vocab-l10-salud.html">
+      <span class="emoji">🩹</span>
+      <h3>La salud</h3>
+      <p>Lección 10 — body parts, the doctor, and that sprained ankle.</p>
+    </a>
+    <a class="card" data-section="vocab-suplementario" href="sections/vocab-suplementario.html">
+      <span class="emoji">📚</span>
+      <h3>Suplementario</h3>
+      <p>Words from your 1121 activities that are on no lesson sheet — plus the traps.</p>
+    </a>
+  </div>
+
+  <h2 class="group-head">Cultura</h2>
+  <div class="card-grid">
     <a class="card" data-section="geography" href="sections/geography.html">
       <span class="emoji">🌎</span>
       <h3>Cultura y Geografía</h3>
@@ -79,12 +138,13 @@
       <p>El móvil, la guagua, la pileta — same thing, different word, depending on where you are.</p>
     </a>
   </div>
+
 </main>
 <p class="footer-note">Built from real SPN1121C course material, minus the boring parts. 🌮</p>
 
 <script src="js/progress.js"></script>
 <script>
-  document.querySelectorAll("#card-grid .card").forEach((card) => {
+  document.querySelectorAll(".card-grid .card").forEach((card) => {
     const sectionId = card.dataset.section;
     const best = Progress.getBestScore(sectionId);
     const completed = Progress.getCompleted(sectionId);

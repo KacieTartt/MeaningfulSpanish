@@ -137,9 +137,18 @@ a { color: var(--link); }
 /* ---------- Card grid ---------- */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 20px;
-  margin-top: 32px;
+  margin-top: 16px;
+}
+.group-head {
+  margin: 44px 0 0;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--accent-dark);
+  border-bottom: 3px solid var(--border);
+  padding-bottom: 6px;
 }
 
 .card {
