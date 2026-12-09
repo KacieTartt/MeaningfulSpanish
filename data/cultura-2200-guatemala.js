@@ -1,4 +1,4 @@
-/* Guatemala y la UVG — Cultural section for SPN 2200's COIL partnership with the Universidad del Valle de Guatemala (Rompehielos, Entrevista, Conversación, Diálogo expansivo) */
+/* Guatemala — Cultural section for SPN 2200: Guatemala, its people and its culture */
 
 const cultura2200GuaData = [
   {
@@ -43,9 +43,9 @@ const cultura2200GuaData = [
   {
     id: "cg16-004",
     type: "fillBlank",
-    prompt: "UVG significa Universidad del ___ de Guatemala.",
-    answers: ["valle"],
-    explanation: "Your COIL partners.",
+    prompt: "La comunidad garífuna de Guatemala vive sobre todo en ___, en la costa del Caribe.",
+    answers: ["livingston"],
+    explanation: "Reachable only by boat.",
   },
   {
     id: "cg16-005",
@@ -106,25 +106,25 @@ const cultura2200GuaData = [
   {
     id: "cg16-013",
     type: "fillBlank",
-    prompt: "COIL significa aprendizaje internacional colaborativo en ___. (online)",
-    answers: ["línea", "linea"],
-    explanation: "Collaborative Online International Learning.",
+    prompt: "El tapado es una sopa garífuna de mariscos con leche de ___.",
+    answers: ["coco"],
+    explanation: "Seafood, plantain and coconut milk.",
   },
   {
     id: "cg16-014",
     type: "multipleChoice",
-    prompt: "¿Qué es la UVG?",
-    choices: ["una universidad privada en Guatemala", "un volcán", "un equipo de fútbol", "un museo"],
+    prompt: "¿Qué es el Popol Vuh?",
+    choices: ["el libro sagrado de los mayas k'iche'", "un volcán", "un plato típico", "un baile moderno"],
     correctIndex: 0,
-    explanation: "Universidad del Valle de Guatemala.",
+    explanation: "It tells how the gods made people out of corn.",
   },
   {
     id: "cg16-015",
     type: "multipleChoice",
-    prompt: "En el Rompehielos con la UVG, compartiste…",
-    choices: ["tu número de teléfono", "tres objetos que representan tu cultura", "una receta de cocina", "un poema"],
+    prompt: "Según el Popol Vuh, los dioses hicieron a los primeros humanos de…",
+    choices: ["barro", "maíz", "madera de pino", "piedra"],
     correctIndex: 1,
-    explanation: "From your COIL activity.",
+    explanation: "After failed tries with mud and wood.",
   },
   {
     id: "cg16-016",
@@ -193,10 +193,10 @@ const cultura2200GuaData = [
   {
     id: "cg16-024",
     type: "multipleChoice",
-    prompt: "En la Entrevista de COIL, los estudiantes de la UVG te preguntaron sobre…",
-    choices: ["tu salario", "tus notas", "tu contexto cultural y cómo aprendes una segunda lengua", "tu dirección"],
+    prompt: "¿Qué es Semuc Champey?",
+    choices: ["un mercado", "una iglesia colonial", "piscinas naturales de agua turquesa sobre un río", "un volcán activo"],
     correctIndex: 2,
-    explanation: "From the COIL instructions.",
+    explanation: "In the jungle of Alta Verapaz.",
   },
   {
     id: "cg16-025",
@@ -209,10 +209,10 @@ const cultura2200GuaData = [
   {
     id: "cg16-026",
     type: "multipleChoice",
-    prompt: "¿Cuál es una buena forma de empezar la conversación con tus compañeros de la UVG?",
-    choices: ["¡Hola! ¿Qué tal? ¿De qué parte de Guatemala sos?", "Dame tu tarea.", "No quiero hablar.", "Adiós."],
+    prompt: "¿Qué es el jocón?",
+    choices: ["un guiso de pollo en salsa verde", "un postre de chocolate", "una bebida de maíz fría", "un pan dulce"],
     correctIndex: 0,
-    explanation: "Try a little voseo!",
+    explanation: "Green tomatillo and cilantro sauce.",
   },
   {
     id: "cg16-027",
@@ -220,7 +220,7 @@ const cultura2200GuaData = [
     prompt: "Estas costumbres de Guatemala…",
     choices: ["son iguales en todo el país", "varían por región, pueblo y familia", "son leyes", "no existen"],
     correctIndex: 1,
-    explanation: "Ask your UVG partners about theirs.",
+    explanation: "Ask a Guatemalan friend about theirs.",
   },
   {
     id: "cg16-028",
@@ -368,10 +368,10 @@ const cultura2200GuaData = [
   {
     id: "cg16-047",
     type: "reorder",
-    prompt: "Arma la frase: 'My partners study at the UVG.'",
-    tokens: ["Mis", "compañeros", "estudian", "en", "la", "UVG"],
-    acceptedAnswers: [["Mis", "compañeros", "estudian", "en", "la", "UVG"]],
-    explanation: "COIL.",
+    prompt: "Arma la frase: 'The Popol Vuh is a sacred book.'",
+    tokens: ["El", "Popol", "Vuh", "es", "un", "libro", "sagrado"],
+    acceptedAnswers: [["El", "Popol", "Vuh", "es", "un", "libro", "sagrado"]],
+    explanation: "The K'iche' sacred text.",
   },
   {
     id: "cg16-048",
