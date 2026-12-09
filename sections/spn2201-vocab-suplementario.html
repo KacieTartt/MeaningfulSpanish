@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vocabulario Suplementario — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn2201">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 2201 · Vocabulario · 6 de 6</div>
+    <h1>📚 Vocabulario Suplementario</h1>
+    <p>Lecciones 16–20 — Words from your 2201 activities that aren't on the lesson sheets: la cerradura, el desagüe, la gotera, la mensualidad, la tanda, en ayunas, la punzada, el sindicato… plus the reporting verbs (afirmar, añadir, asegurar) the grammar leans on. All 350 are on your Vocabulario Suplementario list. <strong>Choose or type the word.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn2201-vocab-suplementario.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn2201VocabSupData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn2201VocabSupData, rootEl: quizRoot, mode: "quiz", sectionId: "spn2201-vocab-suplementario" });
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Estilo Indirecto — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn2201">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 2201 · Gramática · 11 de 12</div>
+    <h1>🗣️ El Estilo Indirecto</h1>
+    <p>Reporting what someone said. If the reporting verb is in the <strong>present</strong> (<em>dice que</em>), tenses barely change. If it's in the <strong>past</strong> (<em>dijo que</em>), they shift back: presente → imperfecto, pretérito → pluscuamperfecto, futuro → <strong>condicional</strong>, mandato → imperfecto del subjuntivo (<em>«Descansa» → Me dijo que descansara</em>). People and places shift too: <em>yo → él, aquí → allí, hoy → ese día, mañana → al día siguiente</em>. Questions: <em>preguntó si…</em> / <em>preguntó cuándo…</em>. <strong>Choose or type the verb.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn2201-estilo-indirecto.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn2201EstIndData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn2201EstIndData, rootEl: quizRoot, mode: "quiz", sectionId: "spn2201-estilo-indirecto" });
+    }
+  });
+</script>
+</body>
+</html>
