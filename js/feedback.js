@@ -87,6 +87,111 @@ const FeedbackBank = {
   ],
 };
 
+/* Spanish feedback for the upper courses (SPN 2200, 2201, 3234, 3300).
+   1120C and 1121C keep the English lists above. */
+const FeedbackBankES = {
+  correct: [
+    "¡Eso es! Lo clavaste.",
+    "¡Correcto! Tu profe está llorando de orgullo.",
+    "¡Perfecto! Ponlo en tu currículum.",
+    "¡Exacto! Ni lo pensaste dos veces.",
+    "¡Bien hecho! Esa respuesta tiene energía de protagonista.",
+    "¡Correcto! Tu yo de las ocho de la mañana no podría.",
+    "¡Qué crack! Limpio y sin errores.",
+    "¡Así se hace!",
+    "¡Correcto! Tu abuela estaría presumiendo de ti.",
+    "¡Perfecto! Sin comentarios.",
+    "¡Bravo! Aplausos desde la última fila.",
+    "¡Correcto! Las tildes ya te tienen miedo.",
+    "¡Muy bien! Tu cerebro subió de nivel.",
+    "¡Brutal! En el buen sentido.",
+    "¡Correcto! Captura de pantalla para el chat del grupo.",
+    "¡Excelente! Un diez de diez.",
+    "¡Eso! Tu yo del futuro, de intercambio en el extranjero, te da las gracias.",
+    "¡Correcto! Entendiste la tarea.",
+    "¡Chévere! Correcto y con estilo.",
+    "¡Correcto! Misión principal: +1.",
+    "¡Toma ya! Otra más para la colección.",
+    "¡Correcto! Así se habla.",
+    "¡Lo lograste! Y lo hiciste parecer fácil.",
+    "¡Perfecto! Ni el diccionario lo habría dicho mejor.",
+    "¡Correcto! Vas con todo; no mires abajo.",
+    "¡Muy bien! Tus neuronas están de fiesta.",
+    "¡Correcto! Hasta el subjuntivo te respeta.",
+    "¡Impecable! Ni una coma fuera de lugar.",
+    "¡Correcto! Esa respuesta merece un trofeo.",
+    "¡Genial! Tu español está que arde.",
+    "¡Correcto! Pura calidad.",
+    "¡Bien! Eso fue de manual, del bueno.",
+    "¡Correcto! El grupo de estudio te necesita.",
+    "¡Respuesta de libro! Y del libro bueno.",
+    "¡Correcto! Hoy te ganaste un descanso con snacks.",
+    "¡Perfecto! El examen final ya está temblando.",
+    "¡Correcto! Hablas como si llevaras años.",
+    "¡Olé! Eso estuvo fino.",
+    "¡Correcto! Nivel: experto en potencia.",
+    "¡Bien hecho! Sigue así.",
+  ],
+  incorrect: [
+    "Casi. Inténtalo otra vez.",
+    "No exactamente, pero te damos un diez en confianza.",
+    "Uy, por poco. Respira y vuelve a intentarlo.",
+    "No es esa, pero vas por buen camino.",
+    "Casi, casi. El verbo lo sintió.",
+    "No exactamente. Lee la explicación y dale otra vez.",
+    "Esta vez no, pero los errores también enseñan.",
+    "Uy, giro inesperado: no era esa.",
+    "Todavía no, pero con buena onda. Otra vez.",
+    "Por poco. Hasta Cervantes necesitó un segundo borrador.",
+    "Casi. Estás más cerca de lo que crees.",
+    "No era esa puerta; la correcta está justo al lado.",
+    "Todavía no. Así se aprende.",
+    "Esta no, pero con valentía. Respetamos la valentía.",
+    "Uy. Sacúdetelo y vuelve a intentarlo.",
+    "Mmm, no es esa. La respuesta está en la explicación de abajo.",
+    "Casi. Las terminaciones y las tildes son traicioneras.",
+    "Se te escapó esta. ¡A pescarla otra vez!",
+    "Ay, no. Pero ahora ya lo sabes.",
+    "Todavía no. Tu yo del futuro dice: inténtalo otra vez.",
+    "Casi. Aprende la regla y vuelve más fuerte.",
+    "No exactamente; esa respuesta huele a «solo leí el resumen».",
+    "Por poco. Los dioses de la gramática piden otra ronda.",
+    "No es esa. Todo experto fue principiante alguna vez.",
+    "Casi. Respira hondo, una vez más.",
+    "Esta no. Considéralo una ronda de práctica gratis.",
+    "Uy, tu cerebro todavía estaba cargando.",
+    "Casi. Hasta los hablantes nativos tienen días así.",
+    "Todavía no, pero el semestre no ha terminado.",
+    "Por poco. Bebe agua y vuelve a intentarlo.",
+    "Esta vez no. Mañana la clavas.",
+    "Mmm, casi. El esfuerzo cuenta.",
+    "Casi. El chat de la familia sigue creyendo en ti.",
+    "No exactamente. Hasta el gato de tu compañero de cuarto te apoya.",
+    "Uy, no. Pero la confianza, impecable.",
+    "Casi. Una más y te sale.",
+    "Esta no. Error detectado, aprendizaje desbloqueado.",
+    "Por poco. Vuelve a leer la pregunta con calma.",
+    "No es esa, pero no pasa nada. ¡Otra vez!",
+    "Casi. Este es el comienzo de tu historia de superación.",
+  ],
+};
+
+const GradeReactionsES = [
+  { min: 0.9, grade: "A+", msg: "Impecable. Podrías dar esta sección tú." },
+  { min: 0.75, grade: "A-", msg: "Muy sólido. Esa nota va directo al refrigerador." },
+  { min: 0.6, grade: "B", msg: "Buen trabajo. Un poco más de repaso y lo dominas." },
+  { min: 0.4, grade: "C+", msg: "Progreso, no perfección. Repasa las que fallaste." },
+  { min: 0, grade: "¡Ánimo!", msg: "Ronda difícil, pero para eso está el botón de repetir. Sin estrés." },
+];
+
+/* A section page says which course it belongs to in its back link
+   (../index.html#spn2200). Those four courses get Spanish feedback. */
+function feedbackInSpanish() {
+  const link = document.querySelector(".back-link");
+  const href = (link && link.getAttribute("href")) || "";
+  return /#spn(2200|2201|3234|3300)\b/.test(href);
+}
+
 function pickRandom(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
 }
@@ -97,8 +202,10 @@ function pickRandom(arr) {
    same visit instead of starting over on every page. */
 const _bagMemory = {};
 function pickFresh(kind) {
-  const arr = FeedbackBank[kind];
-  const key = "ms-feedback-bag-" + kind;
+  const es = feedbackInSpanish();
+  const arr = (es ? FeedbackBankES : FeedbackBank)[kind];
+  const key = "ms-feedback-bag-" + (es ? "es-" : "") + kind;
+  kind = (es ? "es-" : "") + kind;
   let state = null;
   try { state = JSON.parse(sessionStorage.getItem(key)); } catch (e) { state = null; }
   if (!state) state = _bagMemory[kind] || { bag: [], last: -1 };
@@ -174,5 +281,5 @@ const GradeReactions = [
 ];
 
 function getGradeReaction(fraction) {
-  return GradeReactions.find((g) => fraction >= g.min);
+  return (feedbackInSpanish() ? GradeReactionsES : GradeReactions).find((g) => fraction >= g.min);
 }
