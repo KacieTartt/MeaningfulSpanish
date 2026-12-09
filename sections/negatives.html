@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palabras Indefinidas y Negativas — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">Sección 10 de 12</div>
+    <h1>🙅 Palabras Indefinidas y Negativas</h1>
+    <p>Nada, nadie, nunca, ningún, tampoco — the section where English brain actively sabotages you. In Spanish, the double negative isn't a mistake, it's the rule: negative word AFTER the verb means NO in front of it. <strong>Type the one missing word, accents included. Where a verb is in parentheses, conjugate it in the present tense.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js"></script>
+<script src="../data/negatives.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: negativesData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: negativesData, rootEl: quizRoot, mode: "quiz", sectionId: "negatives" });
+    }
+  });
+</script>
+</body>
+</html>
