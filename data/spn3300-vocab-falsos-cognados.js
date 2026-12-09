@@ -1,4 +1,4 @@
-/* Falsos Cognados — SPN 3300: common errors in student compositions (falsos cognados) */
+/* Cognados Falsos — SPN 3300: common errors in student compositions (cognados falsos) */
 
 const spn3300FalsosData = [
   {
