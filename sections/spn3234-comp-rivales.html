@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>«Los rivales y el juez» — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn3234">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 3234 · Comprensión · 1 de 9</div>
+    <h1>🐸 «Los rivales y el juez»</h1>
+    <p>A fable collected by the Peruvian writer <strong>Ciro Alegría</strong> (1909–1967): a toad and a cicada argue about whose song is better and ask a heron to judge. Questions on what happens, the key words, and how the fable works — <em>personificación</em>, <em>prefiguración</em>, <em>ironía</em>, <em>moraleja</em>. Read the text first; nothing here reproduces it. <strong>Choose, type or build the answer.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js?v=20261209es"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn3234-comp-rivales.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn3234RivalesData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn3234RivalesData, rootEl: quizRoot, mode: "quiz", sectionId: "spn3234-comp-rivales" });
+    }
+  });
+</script>
+</body>
+</html>
