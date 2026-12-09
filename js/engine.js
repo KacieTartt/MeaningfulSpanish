@@ -182,7 +182,16 @@ function renderMatching(item, container, onAnswered) {
 }
 
 function renderReorder(item, container, onAnswered) {
-  const pool = item.tokens.map((t, i) => ({ text: t, id: i, placed: false }));
+  /* Shuffle the chips. The data lists tokens in the correct order, so without this
+     every sentence appeared already solved. Reshuffle until the starting order is
+     not itself an accepted answer (a few tries; 1–2 token items can't avoid it). */
+  let order = item.tokens.slice();
+  const isSolved = (arr) => item.acceptedAnswers.some((ans) => ans.join(" ") === arr.join(" "));
+  for (let tries = 0; tries < 20; tries++) {
+    order = shuffle(item.tokens);
+    if (!isSolved(order)) break;
+  }
+  const pool = order.map((t, i) => ({ text: t, id: i, placed: false }));
   const slotOrder = [];
   let answered = false;
 
