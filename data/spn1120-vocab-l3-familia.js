@@ -371,7 +371,7 @@ const spn1120VocabL3Data = [
     type: "reorder",
     prompt: "Arma la frase: 'My cousin is tall and athletic.'",
     tokens: ["Mi", "prima", "es", "alta", "y", "atlética"],
-    acceptedAnswers: [["Mi", "prima", "es", "alta", "y", "atlética"]],
+    acceptedAnswers: [["Mi", "prima", "es", "alta", "y", "atlética"], ["Mi", "prima", "es", "atlética", "y", "alta"]],
     explanation: "Feminine adjectives.",
   },
   {

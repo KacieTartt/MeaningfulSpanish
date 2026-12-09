@@ -270,9 +270,9 @@ const directObjectPronounsData = [
   {
     id: "dop-029",
     type: "reorder",
-    prompt: "Tu amigo sigue posponiendo la tarea de química. Dile, con un mandato afirmativo, '¡Do it now!' (usar el mandato irregular 'haz' + la).",
-    tokens: ["Hazla", "ahora"],
-    acceptedAnswers: [["Hazla", "ahora"]],
+    prompt: "Tu amigo sigue posponiendo la tarea de química. Dile, con un mandato afirmativo, '¡Do it right now!' (usar el mandato irregular 'haz' + la).",
+    tokens: ["Hazla", "ahora", "mismo"],
+    acceptedAnswers: [["Hazla", "ahora", "mismo"]],
     explanation: "'Haz' is the irregular tú command for hacer; the pronoun still attaches to the end: haz + la → hazla.",
   },
   {

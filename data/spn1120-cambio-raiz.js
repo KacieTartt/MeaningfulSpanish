@@ -387,7 +387,7 @@ const spn1120CambioRaizData = [
     type: "reorder",
     prompt: "Arma la frase: 'She always orders coffee.'",
     tokens: ["Ella", "siempre", "pide", "café"],
-    acceptedAnswers: [["Ella", "siempre", "pide", "café"]],
+    acceptedAnswers: [["Ella", "siempre", "pide", "café"], ["Ella", "pide", "café", "siempre"]],
     explanation: "Pedir → pide.",
   },
   {

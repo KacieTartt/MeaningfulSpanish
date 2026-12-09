@@ -377,7 +377,7 @@ const spn1120VocabL5Data = [
     type: "reorder",
     prompt: "Arma la frase: 'I need my passport and my boarding pass.'",
     tokens: ["Necesito", "mi", "pasaporte", "y", "mi", "boleto", "de", "embarque"],
-    acceptedAnswers: [["Necesito", "mi", "pasaporte", "y", "mi", "boleto", "de", "embarque"]],
+    acceptedAnswers: [["Necesito", "mi", "pasaporte", "y", "mi", "boleto", "de", "embarque"], ["Necesito", "mi", "boleto", "de", "embarque", "y", "mi", "pasaporte"]],
     explanation: "Travel essentials.",
   },
   {

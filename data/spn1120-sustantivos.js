@@ -375,7 +375,7 @@ const spn1120SustantivosData = [
     type: "reorder",
     prompt: "Arma la frase: 'I have some pencils and a notebook.'",
     tokens: ["Tengo", "unos", "lápices", "y", "un", "cuaderno"],
-    acceptedAnswers: [["Tengo", "unos", "lápices", "y", "un", "cuaderno"]],
+    acceptedAnswers: [["Tengo", "unos", "lápices", "y", "un", "cuaderno"], ["Tengo", "un", "cuaderno", "y", "unos", "lápices"]],
     explanation: "Unos lápices (z → ces), un cuaderno.",
   },
   {

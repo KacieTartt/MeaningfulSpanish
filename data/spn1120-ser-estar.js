@@ -386,9 +386,9 @@ const spn1120SerEstarData = [
   {
     id: "s5se-049",
     type: "reorder",
-    prompt: "Arma la frase: 'We are students.'",
-    tokens: ["Somos", "estudiantes"],
-    acceptedAnswers: [["Somos", "estudiantes"]],
+    prompt: "Arma la frase: 'We are Spanish students.'",
+    tokens: ["Somos", "estudiantes", "de", "español"],
+    acceptedAnswers: [["Somos", "estudiantes", "de", "español"]],
     explanation: "Identity → ser.",
   },
   {

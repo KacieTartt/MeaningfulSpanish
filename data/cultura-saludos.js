@@ -364,9 +364,9 @@ const culturaSaludosData = [
   {
     id: "csal-046",
     type: "reorder",
-    prompt: "Arma la frase: 'Enjoy your meal!'",
-    tokens: ["¡Buen", "provecho!"],
-    acceptedAnswers: [["¡Buen", "provecho!"]],
+    prompt: "Arma la frase: 'Enjoy your meal, Grandma!'",
+    tokens: ["¡Buen", "provecho,", "abuela!"],
+    acceptedAnswers: [["¡Buen", "provecho,", "abuela!"]],
     explanation: "Said before or during a meal.",
   },
   {
@@ -396,9 +396,9 @@ const culturaSaludosData = [
   {
     id: "csal-050",
     type: "reorder",
-    prompt: "Arma la frase: 'You can use tú with me.'",
-    tokens: ["Puedes", "tutearme"],
-    acceptedAnswers: [["Puedes", "tutearme"]],
+    prompt: "Arma la frase: 'You can use tú with me if you want.'",
+    tokens: ["Puedes", "tutearme", "si", "quieres"],
+    acceptedAnswers: [["Puedes", "tutearme", "si", "quieres"]],
     explanation: "Tutear = to use tú.",
   },
 ];

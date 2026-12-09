@@ -373,9 +373,9 @@ const spn1120PronombresData = [
   {
     id: "s1pro-047",
     type: "reorder",
-    prompt: "Arma la pregunta formal: 'And you?'",
-    tokens: ["¿Y", "usted?"],
-    acceptedAnswers: [["¿Y", "usted?"]],
+    prompt: "Arma la respuesta formal: 'Very well, thanks. And you?'",
+    tokens: ["Muy", "bien,", "gracias.", "¿Y", "usted?"],
+    acceptedAnswers: [["Muy", "bien,", "gracias.", "¿Y", "usted?"]],
     explanation: "Formal. Informal: ¿Y tú?",
   },
   {

@@ -376,9 +376,9 @@ const spn1120IrData = [
   {
     id: "s3ir-048",
     type: "reorder",
-    prompt: "Arma la pregunta: 'Where are you going?'",
-    tokens: ["¿Adónde", "vas?"],
-    acceptedAnswers: [["¿Adónde", "vas?"]],
+    prompt: "Arma la pregunta: 'Where are you going on Saturday?'",
+    tokens: ["¿Adónde", "vas", "el", "sábado?"],
+    acceptedAnswers: [["¿Adónde", "vas", "el", "sábado?"]],
     explanation: "Ir pairs with adónde.",
   },
   {

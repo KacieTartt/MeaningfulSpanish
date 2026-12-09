@@ -394,7 +394,7 @@ const spn1120AlfabetoData = [
     type: "reorder",
     prompt: "Arma la frase: 'B and v sound the same.'",
     tokens: ["La", "be", "y", "la", "uve", "suenan", "igual"],
-    acceptedAnswers: [["La", "be", "y", "la", "uve", "suenan", "igual"]],
+    acceptedAnswers: [["La", "be", "y", "la", "uve", "suenan", "igual"], ["La", "uve", "y", "la", "be", "suenan", "igual"]],
     explanation: "Same sound, different letters.",
   },
   {

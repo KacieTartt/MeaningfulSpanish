@@ -397,7 +397,7 @@ const vocabSuplementarioData = [
     type: "reorder",
     prompt: "Arma la oración en español: 'My neighbor always complains about the noise.'",
     tokens: ["Mi", "vecino", "siempre", "se", "queja", "del", "ruido"],
-    acceptedAnswers: [["Mi", "vecino", "siempre", "se", "queja", "del", "ruido"]],
+    acceptedAnswers: [["Mi", "vecino", "siempre", "se", "queja", "del", "ruido"], ["Mi", "vecino", "se", "queja", "siempre", "del", "ruido"]],
     explanation: "Quejarse de → se queja del ruido.",
   },
   {

@@ -364,7 +364,7 @@ const spn1120AdjetivosData = [
     type: "reorder",
     prompt: "Arma la frase: 'My cousins are tall and athletic.'",
     tokens: ["Mis", "primos", "son", "altos", "y", "atléticos"],
-    acceptedAnswers: [["Mis", "primos", "son", "altos", "y", "atléticos"]],
+    acceptedAnswers: [["Mis", "primos", "son", "altos", "y", "atléticos"], ["Mis", "primos", "son", "atléticos", "y", "altos"]],
     explanation: "Masculine plural adjectives.",
   },
   {

@@ -369,7 +369,7 @@ const spn1120VocabSuplData = [
   {
     id: "svs-046",
     type: "reorder",
-    prompt: "Arma la frase: 'The climate of Florida is very hot.'",
+    prompt: "Arma la frase: 'The climate of Florida is very humid.'",
     tokens: ["El", "clima", "de", "Florida", "es", "muy", "húmedo"],
     acceptedAnswers: [["El", "clima", "de", "Florida", "es", "muy", "húmedo"]],
     explanation: "El clima — masculine despite the -a.",

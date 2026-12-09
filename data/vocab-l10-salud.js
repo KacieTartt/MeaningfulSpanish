@@ -374,7 +374,7 @@ const vocabL10Data = [
     type: "reorder",
     prompt: "Arma la oración en español: 'My head and my throat hurt.'",
     tokens: ["Me", "duelen", "la", "cabeza", "y", "la", "garganta"],
-    acceptedAnswers: [["Me", "duelen", "la", "cabeza", "y", "la", "garganta"]],
+    acceptedAnswers: [["Me", "duelen", "la", "cabeza", "y", "la", "garganta"], ["Me", "duelen", "la", "garganta", "y", "la", "cabeza"]],
     explanation: "Two things hurt → duelen (plural).",
   },
   {
@@ -398,7 +398,7 @@ const vocabL10Data = [
     type: "reorder",
     prompt: "Arma la oración en español: 'I have the flu and a fever.'",
     tokens: ["Tengo", "gripe", "y", "fiebre"],
-    acceptedAnswers: [["Tengo", "gripe", "y", "fiebre"]],
+    acceptedAnswers: [["Tengo", "gripe", "y", "fiebre"], ["Tengo", "fiebre", "y", "gripe"]],
     explanation: "Tener gripe / tener fiebre. (Fiebre is on your supplementary list.)",
   },
   {

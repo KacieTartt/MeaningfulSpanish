@@ -175,9 +175,9 @@ const doubleObjectPronounsData = [
   {
     id: "dobp-023",
     type: "reorder",
-    prompt: "Tu amiga quiere que le cuentes la verdad sobre el chisme. Dile que sí, con un mandato afirmativo usando 'contar': 'Cuéntasela ya.'",
-    tokens: ["Cuéntasela", "ya"],
-    acceptedAnswers: [["Cuéntasela", "ya"]],
+    prompt: "Tu amiga quiere que le cuentes la verdad sobre el chisme. Dile que sí, con un mandato afirmativo usando 'contar': 'Cuéntasela ya, por favor.'",
+    tokens: ["Cuéntasela", "ya,", "por", "favor"],
+    acceptedAnswers: [["Cuéntasela", "ya,", "por", "favor"]],
     explanation: "cuenta + se + la → cuéntasela. le (a tu amiga) + la (la verdad) → se la, con acento por los dos pronombres pegados al mandato.",
   },
   {
@@ -199,9 +199,9 @@ const doubleObjectPronounsData = [
   {
     id: "dobp-026",
     type: "reorder",
-    prompt: "Tus roommates llevan días pidiendo el código del wifi. Diles con mandato afirmativo usando 'dar': 'Dáselo ya.'",
-    tokens: ["Dáselo", "ya"],
-    acceptedAnswers: [["Dáselo", "ya"]],
+    prompt: "Tus roommates llevan días pidiendo el código del wifi. Dile a tu hermano, con mandato afirmativo usando 'dar': 'Dáselo ya, por favor.'",
+    tokens: ["Dáselo", "ya,", "por", "favor"],
+    acceptedAnswers: [["Dáselo", "ya,", "por", "favor"]],
     explanation: "da + se + lo → dáselo. les (a tus roommates) + lo (el código) → se lo.",
   },
   {

@@ -377,9 +377,9 @@ const spn1120PresenteData = [
   {
     id: "s2pre-048",
     type: "reorder",
-    prompt: "Arma la pregunta: 'Do you speak Italian?'",
-    tokens: ["¿Hablas", "italiano?"],
-    acceptedAnswers: [["¿Hablas", "italiano?"]],
+    prompt: "Arma la pregunta: 'Do you speak Italian or French?'",
+    tokens: ["¿Hablas", "italiano", "o", "francés?"],
+    acceptedAnswers: [["¿Hablas", "italiano", "o", "francés?"]],
     explanation: "No 'do' in Spanish. Languages are lowercase.",
   },
   {
