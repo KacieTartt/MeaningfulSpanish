@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparativos y Superlativos — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn3300">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 3300 · Gramática · 4 de 12</div>
+    <h1>⚖️ Comparativos y Superlativos</h1>
+    <p>Three structures. <strong>Inequality:</strong> <em>más/menos + adjective/noun/adverb + que</em> — but <em>más de / menos de</em> before a number. <strong>Equality:</strong> <em>tan + adjective/adverb + como</em>; <em>tanto/a/os/as + noun + como</em>; verb + <em>tanto como</em>. <strong>Superlative:</strong> <em>el/la/los/las + (noun) + más + adjective + de</em> — <em>la ciudad más grande <u>del</u> país</em>, never «en». The irregulars: <em>mejor, peor, mayor, menor</em>. And the absolute superlative: <em>-ísimo</em> (<em>riquísimo, facilísimo</em>). <strong>Choose or type the missing word.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn3300-comparativos.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn3300ComparData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn3300ComparData, rootEl: quizRoot, mode: "quiz", sectionId: "spn3300-comparativos" });
+    }
+  });
+</script>
+</body>
+</html>

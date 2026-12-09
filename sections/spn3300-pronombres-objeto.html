@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Los Pronombres de Objeto — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn3300">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 3300 · Gramática · 6 de 12</div>
+    <h1>🔁 Los Pronombres de Objeto</h1>
+    <p>Direct object (<em>lo, la, los, las</em>) answers <em>what?</em> or <em>whom?</em>; indirect object (<em>me, te, le, nos, os, les</em>) answers <em>to/for whom?</em>. Together, the order is <strong>indirect + direct</strong> (<em>me lo, te la</em>), and <em>le/les</em> become <strong>se</strong> before <em>lo/la/los/las</em>: <em>Se lo di</em>, never «le lo». Placement: before a conjugated verb or attached to an infinitive, gerund or affirmative command — with a tilde when the stress needs it (<em>dámelo, explicándoselo</em>). Spanish also repeats the indirect object: <em>Le escribí <u>a mi madre</u></em>. <strong>Choose or type the pronoun.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn3300-pronombres-objeto.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn3300PronData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn3300PronData, rootEl: quizRoot, mode: "quiz", sectionId: "spn3300-pronombres-objeto" });
+    }
+  });
+</script>
+</body>
+</html>

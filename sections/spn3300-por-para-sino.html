@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Por y Para; Pero y Sino — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn3300">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 3300 · Gramática · 11 de 12</div>
+    <h1>🧭 Por y Para; Pero y Sino</h1>
+    <p><strong>Para</strong> points forward to a goal: purpose (<em>para aprender</em>), destination (<em>sale para Lima</em>), deadline (<em>para el lunes</em>), recipient (<em>para ti</em>), opinion (<em>para mí</em>), comparison (<em>alto para su edad</em>). <strong>Por</strong> looks at cause and path: reason (<em>por la lluvia</em>), exchange (<em>lo compré por $20</em>), through/along (<em>por el parque</em>), duration (<em>por dos horas</em>), means (<em>por teléfono</em>), on behalf of, and the agent of a passive (<em>escrito por Borges</em>). <strong>Sino</strong> replaces after a negative: <em>No es rojo <u>sino</u> azul</em>; <strong>sino que</strong> before a conjugated verb; <strong>pero</strong> adds, it doesn't replace. <strong>Choose or type the word.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn3300-por-para-sino.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn3300PorParaData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn3300PorParaData, rootEl: quizRoot, mode: "quiz", sectionId: "spn3300-por-para-sino" });
+    }
+  });
+</script>
+</body>
+</html>

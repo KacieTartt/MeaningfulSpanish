@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Imperfecto del Subjuntivo y las Cláusulas con «Si» — Meaningful Spanish</title>
+<link rel="stylesheet" href="../css/style.css?v=20261209">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../index.html">🌶️ Meaningful Spanish</a>
+  <a class="back-link" href="../index.html#spn3300">← Menú principal</a>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <div class="kicker">SPN 3300 · Gramática · 10 de 12</div>
+    <h1>🌀 El Imperfecto del Subjuntivo y las Cláusulas con «Si»</h1>
+    <p>Form it from the <strong>ellos</strong> preterite: drop <em>-ron</em> and add <em>-ra, -ras, -ra, -ramos, -rais, -ran</em> (<em>hablaron → hablara; tuvieron → tuviera; fueron → fuera</em>), with a tilde on <em>nosotros</em> (<em>habláramos</em>). The <em>-se</em> forms (<em>hablase</em>) mean the same. Use it when the trigger is in the past (<em>Quería que <u>vinieras</u></em>), after <em>como si</em> (always), and in <strong>contrary-to-fact «si» clauses</strong>: <em>Si <u>tuviera</u> dinero, <u>viajaría</u></em>. Never the present subjunctive after <em>si</em>: real conditions use the indicative (<em>Si llueve, me quedo</em>). <strong>Choose or type the verb.</strong></p>
+  </div>
+  <div class="tabs">
+    <button class="tab-btn active" data-target="practice-panel">Práctica</button>
+    <button class="tab-btn" data-target="quiz-panel">Quiz con puntaje</button>
+  </div>
+  <div id="practice-panel" class="panel active">
+    <div id="drill-root"></div>
+  </div>
+  <div id="quiz-panel" class="panel">
+    <div id="quiz-root"></div>
+  </div>
+</main>
+<p class="footer-note">Meaningful Spanish — built for review, not stress. 🌮</p>
+
+<script src="../js/progress.js"></script>
+<script src="../js/feedback.js"></script>
+<script src="../js/engine.js?v=20261209"></script>
+<script src="../data/spn3300-imperfecto-subjuntivo-si.js"></script>
+<script>
+  initTabs(document);
+  QuizEngine.mount({ items: spn3300ImpSubjData, rootEl: document.getElementById("drill-root"), mode: "practice" });
+
+  const quizTab = document.querySelector('[data-target="quiz-panel"]');
+  quizTab.addEventListener("click", () => {
+    const quizRoot = document.getElementById("quiz-root");
+    if (!quizRoot.dataset.mounted) {
+      quizRoot.dataset.mounted = "true";
+      QuizEngine.mount({ items: spn3300ImpSubjData, rootEl: quizRoot, mode: "quiz", sectionId: "spn3300-imperfecto-subjuntivo-si" });
+    }
+  });
+</script>
+</body>
+</html>
