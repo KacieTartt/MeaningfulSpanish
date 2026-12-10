@@ -936,6 +936,7 @@
 <p class="footer-note">Hecho con material real de SPN 1120C, SPN 1121C, SPN 2200, SPN 2201, SPN 3234 y SPN 3300, pero sin la parte aburrida.</p>
 
 <script src="js/progress.js"></script>
+<script src="js/analytics.js?v=20261210a"></script>
 <script>
   // Course tabs: #spn1120 / #spn1121 / #spn2200 / #spn2201 / #spn3234 / #spn3300 in the URL wins, then the last course used, then 1121.
   (function () {
@@ -958,7 +959,7 @@
     let start = location.hash.slice(1);
     if (!start) { try { start = localStorage.getItem(KEY) || ""; } catch (e) {} }
     show(start || "spn1121", !!location.hash);
-    btns.forEach((b) => b.addEventListener("click", () => show(b.dataset.course, true)));
+    btns.forEach((b) => b.addEventListener("click", () => { show(b.dataset.course, true); track(`course/${b.dataset.course}`); }));
     window.addEventListener("hashchange", () => show(location.hash.slice(1), true));
   })();
 

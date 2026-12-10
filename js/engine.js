@@ -292,6 +292,10 @@ const QuizEngine = {
     const { items, rootEl, mode, sectionId, recordProgress = true, noShuffle = false } = config;
     let index = 0;
     let score = 0;
+    /* Anonymous usage counts (analytics.js); a no-op if it is not loaded. */
+    const count = (path, title) => { if (typeof track === "function") track(path, title); };
+    const slug = typeof pageSlug === "function" ? pageSlug() : sectionId || "unknown";
+    if (mode === "quiz" && recordProgress) count(`quiz-start/${slug}`);
     const missed = [];
     const workingItems = noShuffle ? items : shuffle(items);
 
@@ -323,7 +327,11 @@ const QuizEngine = {
 
       const onAnswered = (isCorrect, userAnswer) => {
         if (isCorrect) score++;
-        else missed.push({ item, userAnswer });
+        else {
+          missed.push({ item, userAnswer });
+          const promptText = String(item.prompt || "").replace(/<[^>]+>/g, "").slice(0, 120);
+          count(`wrong/${slug}/${item.id || index + 1}`, promptText);
+        }
         const nextBtn = document.createElement("button");
         nextBtn.className = "btn";
         nextBtn.style.marginTop = "14px";
@@ -342,6 +350,11 @@ const QuizEngine = {
 
     function finish() {
       const fraction = workingItems.length ? score / workingItems.length : 0;
+      count(`done/${mode}/${slug}`);
+      if (mode === "quiz" && recordProgress) {
+        const low = Math.min(90, Math.floor((fraction * 100) / 10) * 10);
+        count(`score/${slug}/${low}-${low === 90 ? 100 : low + 9}`);
+      }
       if (recordProgress && sectionId && mode === "quiz") {
         Progress.recordQuizResult(sectionId, fraction);
       }
