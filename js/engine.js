@@ -62,14 +62,18 @@ function renderFillBlank(item, container, onAnswered) {
     const isCorrect = item.answers.some((a) => normalize(a) === user);
     input.disabled = true;
     checkBtn.disabled = true;
-    /* Some explanations (the geography ones) are just the answer itself, which
-       made a wrong answer read "Bogotá. Correct answer: Bogotá." */
-    const alreadyStated = (item.explanation || "").indexOf(item.answers[0]) !== -1;
-    const extra =
-      isCorrect || alreadyStated
+    /* A wrong answer always gets the correct one, on its own line before the
+       explanation. The old rule skipped it whenever the answer appeared anywhere
+       in the explanation, which hid it on about half the items ("a" inside
+       "A las ocho"). The only skip left is an explanation that IS the answer
+       (the geography ones: "Bogotá."). */
+    const plainExpl = (item.explanation || "").replace(/<[^>]+>/g, "").trim().replace(/[.!]$/, "");
+    const isJustAnswer = plainExpl === item.answers[0];
+    const lead =
+      isCorrect || isJustAnswer
         ? ""
-        : ` Correct answer: <strong>${escapeHtml(item.answers[0])}</strong>.`;
-    showFeedback(feedbackEl, isCorrect, item.explanation + extra, container);
+        : `Correct answer: <strong>${escapeHtml(item.answers[0])}</strong><br>`;
+    showFeedback(feedbackEl, isCorrect, lead + item.explanation, container);
     onAnswered(isCorrect, userVal);
   }
 
