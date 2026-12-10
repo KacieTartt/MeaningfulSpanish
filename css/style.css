@@ -6,14 +6,14 @@
   --bg-card: #ffffff;
   --ink: #241d1a;
   --ink-soft: #5c5049;
-  --accent: #ff5d5d;
-  --accent-dark: #b32c2c;
+  --accent: #4cc38a;
+  --accent-dark: #1b6e45;
   --accent2: #3d5af1;
   --accent3: #ffb703;
   /* Link text is split from --accent2 (button fills) so each can be tuned for
      contrast independently — white-on-blue and blue-on-bg want different blues. */
   --link: #3d5af1;
-  /* Ink for text sitting on a bright fill (amber badge, coral active tab).
+  /* Ink for text sitting on a bright fill (amber badge, green active tab).
      Deliberately NOT overridden in dark mode: the fill stays bright, so the
      text on it must stay dark. */
   --on-bright: #241d1a;
@@ -38,7 +38,7 @@
     --border: #f6efe6;
     --shadow: 6px 6px 0 #000;
     --shadow-sm: 3px 3px 0 #000;
-    --accent-dark: #ff8f85;
+    --accent-dark: #6fdc9c;
     --link: #7e93ff;
     --good: #4fd07f;
     --good-bg: #12331f;
