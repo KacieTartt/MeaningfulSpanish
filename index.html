@@ -6,7 +6,13 @@
 <title>Meaningful Spanish</title>
 <meta name="description" content="Spanish grammar review, minus the soul-crushing homework platform.">
 <link rel="stylesheet" href="css/style.css?v=20261209">
-<style>.course-tabs { justify-content: center; margin-top: 28px; } .course-tabs .tab-btn { font-size: 1.1rem; padding: 12px 28px; }</style>
+<style>
+/* Course tabs: always even rows. Six across on wide screens, 3 + 3 on tablets, 2 + 2 + 2 on phones. */
+.course-tabs { display: grid; grid-template-columns: repeat(2, 1fr); max-width: 560px; margin: 28px auto 24px; }
+.course-tabs .tab-btn { font-size: 1.1rem; padding: 12px 8px; white-space: nowrap; }
+@media (min-width: 600px) { .course-tabs { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 940px) { .course-tabs { grid-template-columns: repeat(6, auto); justify-content: center; max-width: none; } .course-tabs .tab-btn { padding: 12px 20px; } }
+</style>
 </head>
 <body>
 <header class="topbar">
