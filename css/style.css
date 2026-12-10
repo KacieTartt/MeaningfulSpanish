@@ -100,8 +100,8 @@ a { color: var(--link); }
   color: var(--ink);
   display: flex;
   align-items: center;
-  gap: 8px;
 }
+.brand-mark { color: var(--accent-dark); }
 
 .back-link {
   text-decoration: none;
