@@ -24,10 +24,10 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-003",
     type: "multipleChoice",
-    prompt: "Todos los domingos, mi abuela me ___ (llamar) para preguntar por qué no como suficiente.",
+    prompt: "De niño/a, todos los domingos mi abuela me ___ (llamar) para preguntar por qué no comía suficiente.",
     choices: ["llamó", "llamaba", "llama"],
     correctIndex: 1,
-    explanation: "'Todos los domingos' is a habitual-action trigger word — imperfect, not preterite.",
+    explanation: "'De niño/a' + 'todos los domingos' = a past habit — imperfect, not preterite.",
   },
   {
     id: "pvi-004",
@@ -94,7 +94,7 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-012",
     type: "multipleChoice",
-    prompt: "Después de horas de estudiar, por fin ___ (yo - saber) por qué mi código nunca funcionaba.",
+    prompt: "Anoche, después de horas de estudiar, por fin ___ (yo - saber) por qué mi código nunca funcionaba.",
     choices: ["sabía", "supe", "sé"],
     correctIndex: 1,
     explanation: "'Saber' in the preterite means 'found out' — the moment of realization, not an ongoing state of knowing.",
@@ -162,10 +162,10 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-019",
     type: "multipleChoice",
-    prompt: "¿Por qué ___ (tú - llegar) tarde a la reunión del grupo otra vez?",
+    prompt: "¿Por qué ___ (tú - llegar) tarde ayer a la reunión del grupo?",
     choices: ["llegabas", "llegaste", "llegas"],
     correctIndex: 1,
-    explanation: "A specific instance of lateness being called out ('otra vez' notwithstanding, this is about one meeting) — preterite.",
+    explanation: "One specific instance of lateness ('ayer', one meeting) — preterite.",
   },
   {
     id: "pvi-020",
@@ -240,8 +240,7 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-027",
     type: "multipleChoice",
-    prompt:
-      "___ (yo - saber) que mi compañero de cuarto estaba reprobando cálculo solo porque vi sus notas en la mesa.",
+    prompt: "Ayer, al ver sus notas en la mesa, ___ (yo - saber) que mi compañero de cuarto estaba reprobando cálculo.",
     choices: ["Sabía", "Supe", "Sé"],
     correctIndex: 1,
     explanation:
@@ -267,12 +266,10 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-030",
     type: "multipleChoice",
-    prompt:
-      "OJO — trigger words don't always win: mi abuelo siempre ___ (trabajar) en la misma fábrica, hasta que se jubiló a los sesenta y cinco años.",
+    prompt: "OJO — trigger words don't always win: mi abuelo siempre ___ (trabajar) en la misma fábrica: cuarenta años, hasta que se jubiló a los sesenta y cinco.",
     choices: ["trabajaba (imperfecto)", "trabajó (pretérito)"],
     correctIndex: 1,
-    explanation:
-      "'Siempre' usually signals imperfect, but 'hasta que se jubiló' bounds his whole career to a definite endpoint — a completed, bounded life fact takes preterite. Context beats the trigger word.",
+    explanation: "'Siempre' usually signals imperfect, but 'cuarenta años, hasta que se jubiló' wraps his whole career into one finished, measured block — preterite. Context beats the trigger word.",
   },
   {
     id: "pvi-031",
@@ -286,12 +283,10 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-032",
     type: "multipleChoice",
-    prompt:
-      "OJO — trigger words don't always win: todos los días de esa semana de exámenes finales, yo solo ___ (dormir) tres horas.",
+    prompt: "OJO — trigger words don't always win: todos los días de esa semana de exámenes finales fueron un desastre; en total, solo ___ (dormir) diez horas.",
     choices: ["dormía", "dormí", "he dormido"],
     correctIndex: 1,
-    explanation:
-      "'Todos los días' usually triggers imperfect for open-ended habits, but here it's bounded to one specific, completed week ('esa semana de exámenes') — preterite. Context beats the trigger word.",
+    explanation: "'Todos los días' usually triggers imperfect, but 'en total' sums up one finished week — preterite. Context beats the trigger word.",
   },
   {
     id: "pvi-033",
@@ -344,7 +339,7 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-038",
     type: "fillBlank",
-    prompt: "Rara vez ___ (yo - llegar) a tiempo a mi clase de las ocho de la mañana.",
+    prompt: "El semestre pasado, rara vez ___ (yo - llegar) a tiempo a mi clase de las ocho de la mañana.",
     answers: ["llegaba"],
     explanation: "'Rara vez' (rarely) describes a general pattern, even a negative one — imperfect.",
   },
@@ -358,21 +353,21 @@ const preteriteVsImperfectData = [
   {
     id: "pvi-040",
     type: "fillBlank",
-    prompt: "Usualmente, la cafetería del campus ___ (cerrar) a la medianoche entre semana.",
+    prompt: "El año pasado, usualmente la cafetería del campus ___ (cerrar) a la medianoche entre semana.",
     answers: ["cerraba"],
     explanation: "'Usualmente' signals a general, repeated state — imperfect.",
   },
   {
     id: "pvi-041",
     type: "fillBlank",
-    prompt: "Bruscamente, las luces del apartamento ___ (apagarse) durante la tormenta.",
+    prompt: "Anoche, bruscamente, las luces del apartamento ___ (apagarse) durante la tormenta.",
     answers: ["se apagaron"],
     explanation: "'Bruscamente' (abruptly) marks a sudden, single completed event — preterite.",
   },
   {
     id: "pvi-042",
     type: "fillBlank",
-    prompt: "En general, mis compañeros de clase ___ (participar) poco en las discusiones en línea.",
+    prompt: "El semestre pasado, en general, mis compañeros de clase ___ (participar) poco en las discusiones en línea.",
     answers: ["participaban"],
     explanation: "'En general' frames an ongoing, typical pattern — imperfect.",
   },

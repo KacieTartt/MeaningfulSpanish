@@ -100,8 +100,8 @@ const spn2200SubjUsosData = [
     id: "su13-012",
     type: "fillBlank",
     prompt: "No dudo que el reciclaje ___ (ayudar).",
-    answers: ["ayuda"],
-    explanation: "No dudo = certainty → indicative.",
+    answers: ["ayuda", "ayude"],
+    explanation: "No dudo = certainty, so the indicative (ayuda) is the classroom answer. You'll also hear the subjunctive after «no dudo que», so ayude is accepted too.",
   },
   {
     id: "su13-013",

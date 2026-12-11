@@ -99,7 +99,7 @@ const spn3300PretImpData = [
   {
     id: "pt33-012",
     type: "fillBlank",
-    prompt: "La casa de mis abuelos ___ (ser) pequeña pero acogedora.",
+    prompt: "Cuando yo era niño, la casa de mis abuelos ___ (ser) pequeña pero acogedora.",
     answers: ["era"],
     explanation: "Description → imperfecto.",
   },
@@ -113,21 +113,21 @@ const spn3300PretImpData = [
   {
     id: "pt33-014",
     type: "fillBlank",
-    prompt: "Los estudiantes ___ (traducir) el texto en una hora.",
+    prompt: "Ayer los estudiantes ___ (traducir) el texto en una hora.",
     answers: ["tradujeron"],
     explanation: "Traducir → traduj- → tradujeron (no i).",
   },
   {
     id: "pt33-015",
     type: "fillBlank",
-    prompt: "Yo ___ (leer) la novela entera el fin de semana.",
+    prompt: "Yo ___ (leer) la novela entera el fin de semana pasado.",
     answers: ["leí"],
     explanation: "Leer → leí.",
   },
   {
     id: "pt33-016",
     type: "fillBlank",
-    prompt: "Ellos ___ (leer) el periódico todas las mañanas.",
+    prompt: "Antes, ellos ___ (leer) el periódico todas las mañanas.",
     answers: ["leían"],
     explanation: "Habit.",
   },
@@ -141,7 +141,7 @@ const spn3300PretImpData = [
   {
     id: "pt33-018",
     type: "fillBlank",
-    prompt: "Mi abuelo ___ (contar) historias de Cuba cada Navidad.",
+    prompt: "Cuando yo era niña, mi abuelo ___ (contar) historias de Cuba cada Navidad.",
     answers: ["contaba"],
     explanation: "Habit.",
   },
@@ -338,9 +338,9 @@ const spn3300PretImpData = [
   {
     id: "pt33-043",
     type: "fillBlank",
-    prompt: "Mis abuelos ___ (vivir) en Cuba hasta 1995.",
+    prompt: "Mis abuelos ___ (vivir) en Cuba treinta años, hasta 1995.",
     answers: ["vivieron"],
-    explanation: "Hasta 1995 closes the period → pretérito.",
+    explanation: "Treinta años, hasta 1995: a measured, closed period → pretérito.",
   },
   {
     id: "pt33-044",

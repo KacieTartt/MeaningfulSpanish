@@ -308,10 +308,10 @@ const spn2201SerEstarData = [
   {
     id: "se16-039",
     type: "multipleChoice",
-    prompt: "«El examen ___ difícil.»",
+    prompt: "«El examen ___ el lunes a las nueve.»",
     choices: ["fue", "estuvo", "estaba", "estuvieron"],
     correctIndex: 0,
-    explanation: "Characteristic of the exam → ser.",
+    explanation: "Where or when an event takes place → ser (el examen fue el lunes).",
   },
   {
     id: "se16-040",

@@ -79,7 +79,7 @@ const spn3300SubjData = [
     id: "sj33-009",
     type: "fillBlank",
     prompt: "Creo que la clase ___ (empezar) a las diez.",
-    answers: ["empieza"],
+    answers: ["empieza", "empezará", "va a empezar"],
     explanation: "Belief → indicativo.",
   },
   {
@@ -291,10 +291,10 @@ const spn3300SubjData = [
   {
     id: "sj33-037",
     type: "multipleChoice",
-    prompt: "«No dudo que ___ razón.»",
+    prompt: "«Sé que ___ razón.»",
     choices: ["tengas", "tienes", "tener", "tuvieras"],
     correctIndex: 1,
-    explanation: "No dudo = certainty → indicativo.",
+    explanation: "Saber que = certainty → indicativo.",
   },
   {
     id: "sj33-038",

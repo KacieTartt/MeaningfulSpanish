@@ -128,7 +128,7 @@ const spn3300ClausData = [
     id: "cl33-016",
     type: "fillBlank",
     prompt: "Salió sin que nadie lo ___ (ver).",
-    answers: ["viera"],
+    answers: ["viera", "viese"],
     explanation: "Past main clause → imperfect subjunctive.",
   },
   {

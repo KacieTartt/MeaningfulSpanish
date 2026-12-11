@@ -258,7 +258,7 @@ const spn2201PretImpData = [
   {
     id: "pi16-033",
     type: "multipleChoice",
-    prompt: "«Siempre ___ una copia de seguridad los viernes.»",
+    prompt: "«Antes, siempre ___ una copia de seguridad los viernes.»",
     choices: ["hacíamos", "hicimos", "hacemos", "haremos"],
     correctIndex: 0,
     explanation: "Siempre + past habit → imperfecto.",
@@ -267,7 +267,7 @@ const spn2201PretImpData = [
     id: "pi16-034",
     type: "multipleChoice",
     prompt: "«El técnico dijo que el disco duro ___ dañado.»",
-    choices: ["estuvo", "estaba", "está", "esté"],
+    choices: ["estuvo", "estaba", "estará", "esté"],
     correctIndex: 1,
     explanation: "Describing a state → imperfecto.",
   },
@@ -338,7 +338,7 @@ const spn2201PretImpData = [
   {
     id: "pi16-043",
     type: "multipleChoice",
-    prompt: "«Mi primera computadora ___ lentísima.»",
+    prompt: "«Mi primera computadora ___ lentísima y hacía un ruido horrible.»",
     choices: ["fue", "es", "era", "será"],
     correctIndex: 2,
     explanation: "Description of a thing in the past → imperfecto.",
@@ -354,10 +354,10 @@ const spn2201PretImpData = [
   {
     id: "pi16-045",
     type: "multipleChoice",
-    prompt: "«Cuando vivíamos en Miami, ___ en un apartamento pequeño.»",
-    choices: ["vivíamos", "vivimos", "viviremos", "vivamos"],
+    prompt: "«Cuando vivíamos en Miami, ___ a la playa todos los fines de semana.»",
+    choices: ["íbamos", "fuimos", "iremos", "vayamos"],
     correctIndex: 0,
-    explanation: "Background description → imperfecto.",
+    explanation: "Todos los fines de semana = a past habit → imperfecto.",
   },
   {
     id: "pi16-046",

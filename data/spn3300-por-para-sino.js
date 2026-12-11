@@ -64,7 +64,7 @@ const spn3300PorParaData = [
   {
     id: "pp33-007",
     type: "fillBlank",
-    prompt: "Caminamos ___ el parque.",
+    prompt: "Caminamos ___ el parque. (through)",
     answers: ["por"],
     explanation: "Through.",
   },
@@ -113,7 +113,7 @@ const spn3300PorParaData = [
   {
     id: "pp33-014",
     type: "fillBlank",
-    prompt: "Mañana salgo ___ Bogotá.",
+    prompt: "Mañana salgo ___ Bogotá. (destination)",
     answers: ["para"],
     explanation: "Destination.",
   },
@@ -142,8 +142,8 @@ const spn3300PorParaData = [
     id: "pp33-018",
     type: "fillBlank",
     prompt: "Estudio mejor ___ la noche.",
-    answers: ["por"],
-    explanation: "Parts of the day: por la mañana, por la noche.",
+    answers: ["por", "en", "a"],
+    explanation: "Parts of the day: por la mañana, por la noche. Many Latin Americans say en la noche, and in Argentina and Uruguay a la noche; both are fine.",
   },
   {
     id: "pp33-019",

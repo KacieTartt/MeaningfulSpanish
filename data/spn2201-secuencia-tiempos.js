@@ -79,8 +79,8 @@ const spn2201SecuenciaData = [
     id: "st20-009",
     type: "fillBlank",
     prompt: "Dudo que el cazatalentos ___ (llamar) ayer.",
-    answers: ["haya llamado"],
-    explanation: "Present series + earlier action → presente perfecto del subjuntivo.",
+    answers: ["haya llamado", "llamara", "llamase"],
+    explanation: "Present series + earlier action → presente perfecto del subjuntivo (haya llamado). With «ayer», llamara also works.",
   },
   {
     id: "st20-010",
@@ -93,14 +93,14 @@ const spn2201SecuenciaData = [
     id: "st20-011",
     type: "fillBlank",
     prompt: "La empresa dijo que ___ (cubrir) la vacante al mes siguiente.",
-    answers: ["cubriría"],
+    answers: ["cubriría", "iba a cubrir"],
     explanation: "Reported future from the past → condicional (indicative, no trigger).",
   },
   {
     id: "st20-012",
     type: "fillBlank",
     prompt: "La empresa dice que ___ (cubrir) la vacante el mes que viene.",
-    answers: ["cubrirá", "va a cubrir"],
+    answers: ["cubrirá", "va a cubrir", "cubre"],
     explanation: "Present report → future.",
   },
   {
@@ -120,8 +120,8 @@ const spn2201SecuenciaData = [
   {
     id: "st20-015",
     type: "fillBlank",
-    prompt: "El jefe anunció que la empresa ___ (contratar) a diez personas.",
-    answers: ["contrataría"],
+    prompt: "El jefe anunció que la empresa ___ (contratar) a diez personas el año siguiente.",
+    answers: ["contrataría", "iba a contratar"],
     explanation: "Anunció que + future meaning → condicional.",
   },
   {
@@ -229,9 +229,9 @@ const spn2201SecuenciaData = [
     id: "st20-029",
     type: "multipleChoice",
     prompt: "«Me alegra que ___ el trabajo ayer.» (tú, conseguir)",
-    choices: ["hubieras conseguido", "consiguieras", "hayas conseguido", "consigues"],
+    choices: ["hubieras conseguido", "conseguirías", "hayas conseguido", "consigues"],
     correctIndex: 2,
-    explanation: "Present series + past action.",
+    explanation: "Present series (me alegra) + an action already done → presente perfecto del subjuntivo.",
   },
   {
     id: "st20-030",
