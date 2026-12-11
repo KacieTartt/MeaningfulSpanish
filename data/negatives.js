@@ -33,15 +33,15 @@ const negativesData = [
   {
     id: "neg-003",
     type: "matching",
-    prompt: "Empareja cada forma con el sustantivo que puede acompañar (o «solo» si va sin sustantivo).",
+    prompt: "Empareja cada palabra con lo que puede acompañar. Fíjate en el género y el número.",
     pairs: [
       { left: "ningún", right: "plato" },
       { left: "ninguna", right: "clase" },
-      { left: "ninguno", right: "(solo, sin sustantivo)" },
-      { left: "algún", right: "libro" },
-      { left: "alguna", right: "fiesta" },
+      { left: "algunos", right: "libros" },
+      { left: "algunas", right: "fiestas" },
+      { left: "nadie", right: "(una persona, sin sustantivo)" },
     ],
-    explanation: "Ninguno and alguno drop the -o right before a masculine singular noun (ningún plato, algún libro). Standing alone, they keep it: No tengo ninguno.",
+    explanation: "These words agree with their noun: ninguna clase, algunos libros, algunas fiestas. Ninguno and alguno drop the -o right before a masculine singular noun (ningún plato, algún libro). Ninguno is almost always singular. Nadie never takes a noun: No veo a nadie.",
   },
   {
     id: "neg-004",

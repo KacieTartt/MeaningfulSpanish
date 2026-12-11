@@ -29,9 +29,9 @@ const demonstrativesData = [
       { left: "esta", right: "blusa" },
       { left: "estos", right: "zapatos" },
       { left: "estas", right: "sandalias" },
-      { left: "aquellos", right: "guantes" },
+      { left: "esto", right: "¿Qué es ___? (sin sustantivo)" },
     ],
-    explanation: "Demonstrative adjectives agree with the noun in gender and number, just like any other adjective.",
+    explanation: "Demonstrative adjectives agree with the noun in gender and number, just like any other adjective. Esto is neuter: it never takes a noun, so it is the one for something you can't name yet.",
   },
   {
     id: "dem-003",
