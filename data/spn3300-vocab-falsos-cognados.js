@@ -398,7 +398,7 @@ const spn3300FalsosData = [
     type: "reorder",
     prompt: "Arma la frase: 'Currently I work at a bookstore.'",
     tokens: ["Actualmente", "trabajo", "en", "una", "librería"],
-    acceptedAnswers: [["Actualmente", "trabajo", "en", "una", "librería"]],
+    acceptedAnswers: [["Actualmente", "trabajo", "en", "una", "librería"], ["trabajo", "en", "una", "librería", "Actualmente"]],
     explanation: "Actualmente, librería.",
   },
 ];

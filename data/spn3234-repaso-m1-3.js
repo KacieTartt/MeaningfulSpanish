@@ -400,7 +400,7 @@ const spn3234Repaso13Data = [
     type: "reorder",
     prompt: "Arma la frase: 'Marcos appeared a week later.'",
     tokens: ["Marcos", "apareció", "una", "semana", "después."],
-    acceptedAnswers: [["Marcos", "apareció", "una", "semana", "después."]],
+    acceptedAnswers: [["Marcos", "apareció", "una", "semana", "después."], ["una", "semana", "después.", "Marcos", "apareció"]],
     explanation: "Preterite.",
   },
   {

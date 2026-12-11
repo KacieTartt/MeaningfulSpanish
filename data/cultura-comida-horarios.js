@@ -372,7 +372,7 @@ const culturaComidaData = [
     type: "reorder",
     prompt: "Arma la frase: 'In Spain people eat dinner very late.'",
     tokens: ["En", "España", "la", "gente", "cena", "muy", "tarde"],
-    acceptedAnswers: [["En", "España", "la", "gente", "cena", "muy", "tarde"]],
+    acceptedAnswers: [["En", "España", "la", "gente", "cena", "muy", "tarde"], ["la", "gente", "cena", "muy", "tarde", "En", "España"]],
     explanation: "La gente + singular verb.",
   },
   {

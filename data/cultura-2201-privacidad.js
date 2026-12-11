@@ -374,7 +374,7 @@ const cultura2201PrivData = [
     type: "reorder",
     prompt: "Arma la frase: 'Ask permission before posting.'",
     tokens: ["Pide", "permiso", "antes", "de", "publicar"],
-    acceptedAnswers: [["Pide", "permiso", "antes", "de", "publicar"]],
+    acceptedAnswers: [["Pide", "permiso", "antes", "de", "publicar"], ["antes", "de", "publicar", "Pide", "permiso"]],
     explanation: "Consent.",
   },
   {

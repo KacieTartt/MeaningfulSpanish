@@ -380,7 +380,7 @@ const spn3300ImpSubjData = [
     type: "reorder",
     prompt: "Arma la frase: 'If I were you, I'd study.'",
     tokens: ["Si", "yo", "fuera", "tú,", "estudiaría"],
-    acceptedAnswers: [["Si", "yo", "fuera", "tú,", "estudiaría"]],
+    acceptedAnswers: [["Si", "yo", "fuera", "tú,", "estudiaría"], ["estudiaría", "Si", "yo", "fuera", "tú,"]],
     explanation: "Si yo fuera tú.",
   },
   {

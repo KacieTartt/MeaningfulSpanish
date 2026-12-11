@@ -366,7 +366,7 @@ const spn3300EeuuData = [
     type: "reorder",
     prompt: "Arma la frase: 'I'll call you back tomorrow.'",
     tokens: ["Mañana", "le", "devuelvo", "la", "llamada."],
-    acceptedAnswers: [["Mañana", "le", "devuelvo", "la", "llamada."]],
+    acceptedAnswers: [["Mañana", "le", "devuelvo", "la", "llamada."], ["le", "devuelvo", "la", "llamada.", "Mañana"]],
     explanation: "Devolver la llamada.",
   },
   {

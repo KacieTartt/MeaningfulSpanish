@@ -369,7 +369,7 @@ const spn2201VocabL20Data = [
     type: "reorder",
     prompt: "Arma la frase: 'The headhunter called me yesterday.'",
     tokens: ["El", "cazatalentos", "me", "llamó", "ayer"],
-    acceptedAnswers: [["El", "cazatalentos", "me", "llamó", "ayer"]],
+    acceptedAnswers: [["El", "cazatalentos", "me", "llamó", "ayer"], ["ayer", "me", "llamó", "El", "cazatalentos"], ["ayer", "El", "cazatalentos", "me", "llamó"]],
     explanation: "El cazatalentos.",
   },
   {

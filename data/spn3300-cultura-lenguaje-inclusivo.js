@@ -390,7 +390,7 @@ const spn3300InclusivoData = [
     type: "reorder",
     prompt: "Arma la frase: 'The student body voted yesterday.'",
     tokens: ["El", "alumnado", "votó", "ayer."],
-    acceptedAnswers: [["El", "alumnado", "votó", "ayer."]],
+    acceptedAnswers: [["El", "alumnado", "votó", "ayer."], ["ayer.", "votó", "El", "alumnado"], ["ayer.", "El", "alumnado", "votó"]],
     explanation: "Singular verb.",
   },
   {

@@ -383,7 +383,7 @@ const spn2200PresentePerfectoData = [
     type: "reorder",
     prompt: "Arma la frase: 'They haven't paid the rent yet.'",
     tokens: ["Todavía", "no", "han", "pagado", "el", "alquiler"],
-    acceptedAnswers: [["Todavía", "no", "han", "pagado", "el", "alquiler"]],
+    acceptedAnswers: [["Todavía", "no", "han", "pagado", "el", "alquiler"], ["no", "han", "pagado", "el", "alquiler", "Todavía"]],
     explanation: "Todavía no.",
   },
   {

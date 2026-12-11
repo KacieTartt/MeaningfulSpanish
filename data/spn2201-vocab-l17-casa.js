@@ -384,7 +384,7 @@ const spn2201VocabL17Data = [
     type: "reorder",
     prompt: "Arma la frase: 'We signed the lease yesterday.'",
     tokens: ["Ayer", "firmamos", "el", "contrato"],
-    acceptedAnswers: [["Ayer", "firmamos", "el", "contrato"]],
+    acceptedAnswers: [["Ayer", "firmamos", "el", "contrato"], ["firmamos", "el", "contrato", "Ayer"]],
     explanation: "El contrato.",
   },
   {

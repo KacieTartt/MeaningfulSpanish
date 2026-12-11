@@ -406,7 +406,7 @@ const spn3300RaeData = [
     type: "reorder",
     prompt: "Arma la frase: 'I always look up my questions online.'",
     tokens: ["Siempre", "consulto", "mis", "dudas", "en", "línea."],
-    acceptedAnswers: [["Siempre", "consulto", "mis", "dudas", "en", "línea."]],
+    acceptedAnswers: [["Siempre", "consulto", "mis", "dudas", "en", "línea."], ["consulto", "Siempre", "mis", "dudas", "en", "línea."]],
     explanation: "Consultar dudas.",
   },
 ];

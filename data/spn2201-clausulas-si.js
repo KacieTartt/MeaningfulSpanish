@@ -372,7 +372,7 @@ const spn2201SiData = [
     type: "reorder",
     prompt: "Arma la frase: 'If you pay late, they charge a fee.'",
     tokens: ["Si", "pagas", "tarde,", "te", "cobran", "un", "cargo"],
-    acceptedAnswers: [["Si", "pagas", "tarde,", "te", "cobran", "un", "cargo"]],
+    acceptedAnswers: [["Si", "pagas", "tarde,", "te", "cobran", "un", "cargo"], ["te", "cobran", "un", "cargo", "Si", "pagas", "tarde,"]],
     explanation: "Pattern 1.",
   },
   {
@@ -388,7 +388,7 @@ const spn2201SiData = [
     type: "reorder",
     prompt: "Arma la frase: 'If I were you, I would save more.'",
     tokens: ["Si", "yo", "fuera", "tú,", "ahorraría", "más"],
-    acceptedAnswers: [["Si", "yo", "fuera", "tú,", "ahorraría", "más"]],
+    acceptedAnswers: [["Si", "yo", "fuera", "tú,", "ahorraría", "más"], ["ahorraría", "más", "Si", "yo", "fuera", "tú,"]],
     explanation: "Si yo fuera tú.",
   },
   {

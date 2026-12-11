@@ -399,7 +399,7 @@ const spn3300ConectData = [
     type: "reorder",
     prompt: "Arma la frase: 'Since it's late, let's go.'",
     tokens: ["Ya", "que", "es", "tarde,", "vámonos"],
-    acceptedAnswers: [["Ya", "que", "es", "tarde,", "vámonos"]],
+    acceptedAnswers: [["Ya", "que", "es", "tarde,", "vámonos"], ["vámonos", "Ya", "que", "es", "tarde,"]],
     explanation: "Ya que.",
   },
 ];

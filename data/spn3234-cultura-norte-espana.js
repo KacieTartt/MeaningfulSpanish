@@ -366,7 +366,7 @@ const spn3234NorteData = [
     type: "reorder",
     prompt: "Arma la frase: 'It rains a lot in the north of Spain.'",
     tokens: ["Llueve", "mucho", "en", "el", "norte", "de", "España."],
-    acceptedAnswers: [["Llueve", "mucho", "en", "el", "norte", "de", "España."]],
+    acceptedAnswers: [["Llueve", "mucho", "en", "el", "norte", "de", "España."], ["en", "el", "norte", "de", "España.", "Llueve", "mucho"]],
     explanation: "Llover: llueve.",
   },
   {

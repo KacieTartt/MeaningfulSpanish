@@ -375,7 +375,7 @@ const cultura2200VivData = [
     type: "reorder",
     prompt: "Arma la frase: 'People still live in Ollantaytambo.'",
     tokens: ["La", "gente", "todavía", "vive", "en", "Ollantaytambo"],
-    acceptedAnswers: [["La", "gente", "todavía", "vive", "en", "Ollantaytambo"]],
+    acceptedAnswers: [["La", "gente", "todavía", "vive", "en", "Ollantaytambo"], ["La", "gente", "vive", "todavía", "en", "Ollantaytambo"]],
     explanation: "Living Inca town.",
   },
   {

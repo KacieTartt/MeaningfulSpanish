@@ -365,7 +365,7 @@ const spn3300ApersData = [
     type: "reorder",
     prompt: "Arma la frase: 'I don't know anyone here.'",
     tokens: ["No", "conozco", "a", "nadie", "aquí"],
-    acceptedAnswers: [["No", "conozco", "a", "nadie", "aquí"]],
+    acceptedAnswers: [["No", "conozco", "a", "nadie", "aquí"], ["aquí", "No", "conozco", "a", "nadie"]],
     explanation: "Double negative + a.",
   },
   {

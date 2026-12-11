@@ -365,7 +365,7 @@ const spn3300PrepData = [
     type: "reorder",
     prompt: "Arma la frase: 'I always think about you.'",
     tokens: ["Siempre", "pienso", "en", "ti"],
-    acceptedAnswers: [["Siempre", "pienso", "en", "ti"]],
+    acceptedAnswers: [["Siempre", "pienso", "en", "ti"], ["pienso", "Siempre", "en", "ti"], ["pienso", "en", "ti", "Siempre"]],
     explanation: "Pensar en.",
   },
   {

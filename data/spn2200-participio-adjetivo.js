@@ -368,7 +368,7 @@ const spn2200ParticipioAdjData = [
     type: "reorder",
     prompt: "Arma la frase: 'The dishes are already washed.'",
     tokens: ["Los", "platos", "ya", "están", "lavados"],
-    acceptedAnswers: [["Los", "platos", "ya", "están", "lavados"]],
+    acceptedAnswers: [["Los", "platos", "ya", "están", "lavados"], ["ya", "están", "lavados", "Los", "platos"]],
     explanation: "Masculine plural.",
   },
   {

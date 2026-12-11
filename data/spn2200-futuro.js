@@ -361,7 +361,7 @@ const spn2200FuturoData = [
     type: "reorder",
     prompt: "Arma la frase: 'I will call you tomorrow.'",
     tokens: ["Te", "llamaré", "mañana"],
-    acceptedAnswers: [["Te", "llamaré", "mañana"]],
+    acceptedAnswers: [["Te", "llamaré", "mañana"], ["mañana", "Te", "llamaré"]],
     explanation: "Pronoun before the conjugated verb.",
   },
   {
@@ -369,7 +369,7 @@ const spn2200FuturoData = [
     type: "reorder",
     prompt: "Arma la frase: 'We will be able to connect later.'",
     tokens: ["Podremos", "conectarnos", "más", "tarde"],
-    acceptedAnswers: [["Podremos", "conectarnos", "más", "tarde"]],
+    acceptedAnswers: [["Podremos", "conectarnos", "más", "tarde"], ["más", "tarde", "Podremos", "conectarnos"]],
     explanation: "Poder → podr-.",
   },
   {

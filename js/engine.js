@@ -206,7 +206,11 @@ function renderReorder(item, container, onAnswered) {
      every sentence appeared already solved. Reshuffle until the starting order is
      not itself an accepted answer (a few tries; 1–2 token items can't avoid it). */
   let order = item.tokens.slice();
-  const isSolved = (arr) => item.acceptedAnswers.some((ans) => ans.join(" ") === arr.join(" "));
+  /* Compare without capitals or punctuation, so an accepted alternate order
+     («Te llamaré mañana» / «Mañana te llamaré») works even though the tiles
+     carry the capital and the period of the first answer. */
+  const norm = (arr) => arr.map((t) => t.toLowerCase().replace(/[.,;:!?¡¿«»]/g, "")).filter(Boolean).join(" ");
+  const isSolved = (arr) => item.acceptedAnswers.some((ans) => norm(ans) === norm(arr));
   for (let tries = 0; tries < 20; tries++) {
     order = shuffle(item.tokens);
     if (!isSolved(order)) break;
@@ -261,8 +265,9 @@ function renderReorder(item, container, onAnswered) {
 
   checkBtn.addEventListener("click", () => {
     if (answered) return;
-    const built = slotOrder.map((id) => pool.find((t) => t.id === id).text).join(" ");
-    const isCorrect = item.acceptedAnswers.some((ans) => ans.join(" ") === built);
+    const builtTokens = slotOrder.map((id) => pool.find((t) => t.id === id).text);
+    const built = builtTokens.join(" ");
+    const isCorrect = item.acceptedAnswers.some((ans) => norm(ans) === norm(builtTokens));
     answered = true;
     render();
     checkBtn.disabled = true;

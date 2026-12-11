@@ -39,7 +39,7 @@ const doubleObjectPronounsData = [
     type: "reorder",
     prompt: "Tus papás preguntan cuándo les vas a devolver el dinero que te prestaron. Arma: 'Se lo voy a devolver pronto.'",
     tokens: ["Se", "lo", "voy", "a", "devolver", "pronto"],
-    acceptedAnswers: [["Se", "lo", "voy", "a", "devolver", "pronto"]],
+    acceptedAnswers: [["Se", "lo", "voy", "a", "devolver", "pronto"], ["pronto", "Se", "lo", "voy", "a", "devolver"]],
     explanation: "les (a tus papás) + lo (el dinero) → se lo. 'Les' becomes 'se' here too, not just 'le.'",
   },
   {
@@ -145,7 +145,7 @@ const doubleObjectPronounsData = [
     type: "reorder",
     prompt: "Tu profesor te pidió los exámenes corregidos, pero se te olvidó traerlos. Arma: 'No se los traje hoy.'",
     tokens: ["No", "se", "los", "traje", "hoy"],
-    acceptedAnswers: [["No", "se", "los", "traje", "hoy"]],
+    acceptedAnswers: [["No", "se", "los", "traje", "hoy"], ["hoy", "No", "se", "los", "traje"]],
     explanation: "'No' va justo antes del par de pronombres: no + se + los. le (a tu profesor) + los (los exámenes) → se los.",
   },
   {
@@ -169,7 +169,7 @@ const doubleObjectPronounsData = [
     type: "reorder",
     prompt: "Tus compañeras de estudio quieren que les prestes tus notas para el examen. Arma, adjuntando ambos pronombres al infinitivo con 'prestar': 'Pienso prestárselas después de clase.'",
     tokens: ["Pienso", "prestárselas", "después", "de", "clase"],
-    acceptedAnswers: [["Pienso", "prestárselas", "después", "de", "clase"]],
+    acceptedAnswers: [["Pienso", "prestárselas", "después", "de", "clase"], ["después", "de", "clase", "Pienso", "prestárselas"]],
     explanation: "prestar + se + las → prestárselas. les (a tus compañeras) + las (las notas) → se las.",
   },
   {

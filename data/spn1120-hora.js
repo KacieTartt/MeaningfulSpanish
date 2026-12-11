@@ -397,7 +397,7 @@ const spn1120HoraData = [
     type: "reorder",
     prompt: "Arma la frase: 'I usually arrive at noon.'",
     tokens: ["Normalmente", "llego", "al", "mediodía"],
-    acceptedAnswers: [["Normalmente", "llego", "al", "mediodía"]],
+    acceptedAnswers: [["Normalmente", "llego", "al", "mediodía"], ["llego", "al", "mediodía", "Normalmente"], ["llego", "Normalmente", "al", "mediodía"]],
     explanation: "Al mediodía = at noon.",
   },
 ];

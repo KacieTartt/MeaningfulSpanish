@@ -396,7 +396,7 @@ const spn1120SaberConocerData = [
     type: "reorder",
     prompt: "Arma la frase: 'I know that the exam is tomorrow.'",
     tokens: ["Sé", "que", "el", "examen", "es", "mañana"],
-    acceptedAnswers: [["Sé", "que", "el", "examen", "es", "mañana"]],
+    acceptedAnswers: [["Sé", "que", "el", "examen", "es", "mañana"], ["Sé", "que", "mañana", "es", "el", "examen"]],
     explanation: "Saber + que.",
   },
 ];

@@ -381,7 +381,7 @@ const vocabL9Data = [
     type: "reorder",
     prompt: "Arma la oración en español: 'I brush my teeth after breakfast.'",
     tokens: ["Me", "cepillo", "los", "dientes", "después", "de", "desayunar"],
-    acceptedAnswers: [["Me", "cepillo", "los", "dientes", "después", "de", "desayunar"]],
+    acceptedAnswers: [["Me", "cepillo", "los", "dientes", "después", "de", "desayunar"], ["después", "de", "desayunar", "Me", "cepillo", "los", "dientes"]],
     explanation: "Cepillarse los dientes. Spanish uses los dientes, not 'mis dientes', with reflexive verbs.",
   },
   {

@@ -407,7 +407,7 @@ const vocabL6Data = [
     type: "reorder",
     prompt: "Arma la oración en español: 'I always wear red sneakers.'",
     tokens: ["Siempre", "llevo", "tenis", "rojos"],
-    acceptedAnswers: [["Siempre", "llevo", "tenis", "rojos"]],
+    acceptedAnswers: [["Siempre", "llevo", "tenis", "rojos"], ["llevo", "Siempre", "tenis", "rojos"]],
     explanation: "Llevar = to wear. Rojos agrees with tenis.",
   },
 ];

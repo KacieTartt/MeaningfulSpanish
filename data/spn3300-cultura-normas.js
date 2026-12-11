@@ -406,7 +406,7 @@ const spn3300NormasData = [
     type: "reorder",
     prompt: "Arma la frase: 'Today I ate tacos.'",
     tokens: ["Hoy", "comí", "tacos."],
-    acceptedAnswers: [["Hoy", "comí", "tacos."]],
+    acceptedAnswers: [["Hoy", "comí", "tacos."], ["comí", "tacos.", "Hoy"]],
     explanation: "Pretérito for today, as in most of Latin America.",
   },
 ];

@@ -380,7 +380,7 @@ const spn2201PretImpData = [
     type: "reorder",
     prompt: "Arma la frase: 'Yesterday I changed my password.'",
     tokens: ["Ayer", "cambié", "mi", "contraseña"],
-    acceptedAnswers: [["Ayer", "cambié", "mi", "contraseña"]],
+    acceptedAnswers: [["Ayer", "cambié", "mi", "contraseña"], ["cambié", "mi", "contraseña", "Ayer"]],
     explanation: "Ayer → pretérito.",
   },
   {

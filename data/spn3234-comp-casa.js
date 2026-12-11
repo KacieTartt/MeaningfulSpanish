@@ -400,7 +400,7 @@ const spn3234CasaData = [
     type: "reorder",
     prompt: "Arma la frase: 'Marcos came back a week later.'",
     tokens: ["Marcos", "volvió", "una", "semana", "después."],
-    acceptedAnswers: [["Marcos", "volvió", "una", "semana", "después."]],
+    acceptedAnswers: [["Marcos", "volvió", "una", "semana", "después."], ["una", "semana", "después.", "Marcos", "volvió"]],
     explanation: "Time expression at the end.",
   },
 ];

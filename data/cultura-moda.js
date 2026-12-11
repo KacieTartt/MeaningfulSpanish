@@ -384,7 +384,7 @@ const culturaModaData = [
     type: "reorder",
     prompt: "Arma la frase: 'I always buy second-hand clothes.'",
     tokens: ["Siempre", "compro", "ropa", "de", "segunda", "mano"],
-    acceptedAnswers: [["Siempre", "compro", "ropa", "de", "segunda", "mano"]],
+    acceptedAnswers: [["Siempre", "compro", "ropa", "de", "segunda", "mano"], ["compro", "Siempre", "ropa", "de", "segunda", "mano"]],
     explanation: "Ropa de segunda mano = used clothes.",
   },
   {

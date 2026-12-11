@@ -363,7 +363,7 @@ const pronounPlacementData = [
     type: "reorder",
     prompt: "Arma la frase: 'I'm going to buy it tomorrow.' (el regalo, before the verb)",
     tokens: ["Lo", "voy", "a", "comprar", "mañana"],
-    acceptedAnswers: [["Lo", "voy", "a", "comprar", "mañana"]],
+    acceptedAnswers: [["Lo", "voy", "a", "comprar", "mañana"], ["mañana", "Lo", "voy", "a", "comprar"]],
     explanation: "Pronoun before the conjugated verb.",
   },
   {
@@ -395,7 +395,7 @@ const pronounPlacementData = [
     type: "reorder",
     prompt: "Arma la frase: 'I want to give it to him today.' (el regalo, attached)",
     tokens: ["Quiero", "dárselo", "hoy"],
-    acceptedAnswers: [["Quiero", "dárselo", "hoy"]],
+    acceptedAnswers: [["Quiero", "dárselo", "hoy"], ["hoy", "Quiero", "dárselo"]],
     explanation: "Le → se; two pronouns attached → dárselo.",
   },
 ];

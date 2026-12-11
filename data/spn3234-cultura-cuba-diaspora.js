@@ -382,7 +382,7 @@ const spn3234CubaDiasporaData = [
     type: "reorder",
     prompt: "Arma la frase: 'They always hoped to return to Cuba.'",
     tokens: ["Siempre", "esperaban", "volver", "a", "Cuba."],
-    acceptedAnswers: [["Siempre", "esperaban", "volver", "a", "Cuba."]],
+    acceptedAnswers: [["Siempre", "esperaban", "volver", "a", "Cuba."], ["esperaban", "Siempre", "volver", "a", "Cuba."]],
     explanation: "Imperfect: a hope repeated for years.",
   },
   {

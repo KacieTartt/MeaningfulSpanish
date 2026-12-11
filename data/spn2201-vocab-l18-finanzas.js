@@ -393,7 +393,7 @@ const spn2201VocabL18Data = [
     type: "reorder",
     prompt: "Arma la frase: 'Check your balance before you pay.'",
     tokens: ["Revisa", "tu", "saldo", "antes", "de", "pagar"],
-    acceptedAnswers: [["Revisa", "tu", "saldo", "antes", "de", "pagar"]],
+    acceptedAnswers: [["Revisa", "tu", "saldo", "antes", "de", "pagar"], ["antes", "de", "pagar", "Revisa", "tu", "saldo"]],
     explanation: "El saldo.",
   },
   {

@@ -240,7 +240,7 @@ const directObjectPronounsData = [
     type: "reorder",
     prompt: "Tu amigo pregunta: '¿Vas a subir las fotos del viaje?' Responde adjuntando el pronombre al infinitivo: 'I'm going to upload them tomorrow.'",
     tokens: ["Voy", "a", "subirlas", "mañana"],
-    acceptedAnswers: [["Voy", "a", "subirlas", "mañana"]],
+    acceptedAnswers: [["Voy", "a", "subirlas", "mañana"], ["mañana", "Voy", "a", "subirlas"]],
     explanation: "'Subirlas' = subir + las, attached right to the end of the infinitive.",
   },
   {
@@ -256,7 +256,7 @@ const directObjectPronounsData = [
     type: "reorder",
     prompt: "Tu roommate pregunta: '¿Puedes contestar los mensajes del chat de grupo?' Responde: 'I can answer them later.'",
     tokens: ["Puedo", "contestarlos", "más", "tarde"],
-    acceptedAnswers: [["Puedo", "contestarlos", "más", "tarde"]],
+    acceptedAnswers: [["Puedo", "contestarlos", "más", "tarde"], ["más", "tarde", "Puedo", "contestarlos"]],
     explanation: "'Contestarlos' = contestar + los, attached to the infinitive after 'puedo.'",
   },
   {
@@ -304,7 +304,7 @@ const directObjectPronounsData = [
     type: "reorder",
     prompt: "Estás explicando por qué vas a entregar tarde el ensayo. Reescribe adjuntando el pronombre al gerundio: 'I'm still writing it.'",
     tokens: ["Todavía", "estoy", "escribiéndolo"],
-    acceptedAnswers: [["Todavía", "estoy", "escribiéndolo"]],
+    acceptedAnswers: [["Todavía", "estoy", "escribiéndolo"], ["estoy", "escribiéndolo", "Todavía"]],
     explanation: "In the present progressive, the pronoun can attach to the gerund instead of going before 'estoy' — escribiendo + lo → escribiéndolo, accent required.",
   },
   {

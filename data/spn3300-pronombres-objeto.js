@@ -363,7 +363,7 @@ const spn3300PronData = [
     type: "reorder",
     prompt: "Arma la frase: 'I gave it to her yesterday.'",
     tokens: ["Se", "lo", "di", "ayer"],
-    acceptedAnswers: [["Se", "lo", "di", "ayer"]],
+    acceptedAnswers: [["Se", "lo", "di", "ayer"], ["ayer", "Se", "lo", "di"]],
     explanation: "Le → se.",
   },
   {

@@ -383,7 +383,7 @@ const spn2200ImpSubjData = [
     type: "reorder",
     prompt: "Arma la frase: 'If I were you, I would accept.'",
     tokens: ["Si", "fuera", "tú,", "aceptaría"],
-    acceptedAnswers: [["Si", "fuera", "tú,", "aceptaría"]],
+    acceptedAnswers: [["Si", "fuera", "tú,", "aceptaría"], ["aceptaría", "Si", "fuera", "tú,"]],
     explanation: "If I were you.",
   },
   {

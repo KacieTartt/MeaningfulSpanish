@@ -393,7 +393,7 @@ const spn2200VocabL15Data = [
     type: "reorder",
     prompt: "Arma la frase: 'She resigned from her job yesterday.'",
     tokens: ["Ayer", "renunció", "a", "su", "trabajo"],
-    acceptedAnswers: [["Ayer", "renunció", "a", "su", "trabajo"]],
+    acceptedAnswers: [["Ayer", "renunció", "a", "su", "trabajo"], ["renunció", "a", "su", "trabajo", "Ayer"]],
     explanation: "Renunciar a.",
   },
   {

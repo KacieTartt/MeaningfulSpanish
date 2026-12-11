@@ -389,7 +389,7 @@ const spn2201ConjData = [
     type: "reorder",
     prompt: "Arma la frase: 'I always pay when I get paid.'",
     tokens: ["Siempre", "pago", "cuando", "me", "pagan"],
-    acceptedAnswers: [["Siempre", "pago", "cuando", "me", "pagan"]],
+    acceptedAnswers: [["Siempre", "pago", "cuando", "me", "pagan"], ["pago", "Siempre", "cuando", "me", "pagan"]],
     explanation: "Habit → indicativo.",
   },
   {

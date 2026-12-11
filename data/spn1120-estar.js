@@ -372,7 +372,7 @@ const spn1120EstarData = [
     type: "reorder",
     prompt: "Arma la frase: 'I am very nervous today.'",
     tokens: ["Estoy", "muy", "nerviosa", "hoy"],
-    acceptedAnswers: [["Estoy", "muy", "nerviosa", "hoy"]],
+    acceptedAnswers: [["Estoy", "muy", "nerviosa", "hoy"], ["hoy", "Estoy", "muy", "nerviosa"]],
     explanation: "Condition → estar.",
   },
   {

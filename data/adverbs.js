@@ -377,7 +377,7 @@ const adverbsData = [
     type: "reorder",
     prompt: "Arma la oración en español: 'I always pay with cash.'",
     tokens: ["Siempre", "pago", "en", "efectivo"],
-    acceptedAnswers: [["Siempre", "pago", "en", "efectivo"]],
+    acceptedAnswers: [["Siempre", "pago", "en", "efectivo"], ["pago", "Siempre", "en", "efectivo"]],
     explanation: "Siempre is an adverb of time with no -mente. (Pago siempre en efectivo works too — but these chips start with a capital S.)",
   },
   {
@@ -393,7 +393,7 @@ const adverbsData = [
     type: "reorder",
     prompt: "Arma la oración en español: 'Lately I buy everything online.' (POV: tu cuenta bancaria llorando.)",
     tokens: ["Últimamente", "compro", "todo", "en", "línea"],
-    acceptedAnswers: [["Últimamente", "compro", "todo", "en", "línea"]],
+    acceptedAnswers: [["Últimamente", "compro", "todo", "en", "línea"], ["compro", "todo", "en", "línea", "Últimamente"]],
     explanation: "último → última → últimamente, accent and all.",
   },
 ];

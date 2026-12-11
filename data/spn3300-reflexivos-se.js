@@ -379,7 +379,7 @@ const spn3300ReflexData = [
     type: "reorder",
     prompt: "Arma la frase: 'Spanish is spoken here.'",
     tokens: ["Aquí", "se", "habla", "español"],
-    acceptedAnswers: [["Aquí", "se", "habla", "español"]],
+    acceptedAnswers: [["Aquí", "se", "habla", "español"], ["se", "habla", "español", "Aquí"]],
     explanation: "Impersonal se.",
   },
   {
