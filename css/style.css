@@ -19,8 +19,8 @@
   --on-bright: #241d1a;
   --good: #146c39;
   --good-bg: #e6f8ec;
-  --bad: #b81236;
-  --bad-bg: #fdeaee;
+  --bad: #6a2fb0;
+  --bad-bg: #f1e9fc;
   --border: #241d1a;
   --radius: 18px;
   --shadow: 6px 6px 0 var(--ink);
@@ -42,8 +42,8 @@
     --link: #7e93ff;
     --good: #4fd07f;
     --good-bg: #12331f;
-    --bad: #ff8fa3;
-    --bad-bg: #3a1620;
+    --bad: #c9a7ff;
+    --bad-bg: #2a1d3d;
   }
 }
 
