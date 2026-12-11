@@ -48,18 +48,28 @@ function renderFillBlank(item, container, onAnswered) {
   const feedbackEl = container.querySelector(".feedback");
   input.focus();
 
+  /* Case and extra spaces never count. Punctuation at either end doesn't
+     count either («Ciudad de México.», «¡punto!»), unless the answer itself
+     has some there: then the mark is the point («Ud.», «EE. UU.», «¿»).
+     Accents always count. */
   function normalize(s) {
     return s.trim().toLowerCase().replace(/\s+/g, " ");
+  }
+  const EDGE = /^[\s.,;:!?¡¿«»"'“”‘’()-]+|[\s.,;:!?¡¿«»"'“”‘’()-]+$/g;
+  function matches(answer, typed) {
+    const a = normalize(answer);
+    const t = normalize(typed);
+    if (a.replace(EDGE, "") !== a) return a === t;
+    return a === t.replace(EDGE, "");
   }
 
   function check() {
     if (input.disabled) return;
     const userVal = input.value;
-    const user = normalize(userVal);
     /* Accents count. An answer spelled without them is wrong, here and
        everywhere else: the accent is part of the word, and in the conjugation
        sections dropping it usually produces a different form outright. */
-    const isCorrect = item.answers.some((a) => normalize(a) === user);
+    const isCorrect = item.answers.some((a) => matches(a, userVal));
     input.disabled = true;
     checkBtn.disabled = true;
     /* A wrong answer always gets the correct one, on its own line before the
