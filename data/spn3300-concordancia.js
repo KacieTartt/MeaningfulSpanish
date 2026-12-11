@@ -6,7 +6,7 @@ const spn3300ConcordData = [
     type: "matching",
     prompt: "Empareja cada sustantivo con su artículo.",
     pairs: [
-      { left: "problema", right: "el" },
+      { left: "problema", right: "el (y es masculino, aunque termina en -a)" },
       { left: "mano", right: "la" },
       { left: "idiomas", right: "los" },
       { left: "fotos", right: "las" },
@@ -19,13 +19,13 @@ const spn3300ConcordData = [
     type: "matching",
     prompt: "Empareja cada sustantivo con el adjetivo que concuerda.",
     pairs: [
-      { left: "la clase", right: "interesante" },
+      { left: "la idea", right: "absurda" },
       { left: "los libros", right: "antiguos" },
-      { left: "las ciudades", right: "grandes" },
+      { left: "las ciudades", right: "modernas" },
       { left: "el sistema", right: "complicado" },
-      { left: "las manos", right: "frías" },
+      { left: "el agua", right: "fría" },
     ],
-    explanation: "Gender and number.",
+    explanation: "Gender and number. El agua is feminine: it takes el only to avoid «la agua», so its adjective is still feminine (fría).",
   },
   {
     id: "cn33-003",

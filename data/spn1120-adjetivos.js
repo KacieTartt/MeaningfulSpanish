@@ -10,9 +10,8 @@ const spn1120AdjetivosData = [
       { left: "los hermanos", right: "altos" },
       { left: "las tías", right: "delgadas" },
       { left: "el abuelo", right: "alto" },
-      { left: "las primas", right: "inteligentes" },
     ],
-    explanation: "Gender AND number must match.",
+    explanation: "Gender AND number must match: simpática (fem. sing.), altos (masc. pl.), delgadas (fem. pl.), alto (masc. sing.).",
   },
   {
     id: "s3adj-002",

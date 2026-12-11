@@ -10,7 +10,7 @@ const spn3234EstructuraData = [
       { left: "el nudo", right: "desarrolla el conflicto" },
       { left: "el clímax", right: "el momento de máxima tensión" },
       { left: "el desenlace", right: "cómo termina" },
-      { left: "el aumento", right: "la fase en que crece la tensión" },
+      { left: "el epílogo", right: "lo que pasa después del final" },
     ],
     explanation: "Plot structure.",
   },

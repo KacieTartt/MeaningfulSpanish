@@ -34,7 +34,7 @@ const spn2200VocabL11Data = [
     pairs: [
       { left: "el enlace", right: "link" },
       { left: "la arroba", right: "@ symbol" },
-      { left: "el buscador", right: "browser" },
+      { left: "el buscador", right: "search engine" },
       { left: "la página de inicio", right: "home page" },
       { left: "la red", right: "network; Web" },
     ],

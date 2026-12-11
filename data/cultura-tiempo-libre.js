@@ -7,12 +7,12 @@ const culturaTiempoLibreData = [
     prompt: "Empareja cada deporte con un país donde es muy popular.",
     pairs: [
       { left: "el béisbol", right: "la República Dominicana" },
-      { left: "el fútbol", right: "Argentina" },
+      { left: "el pato", right: "Argentina" },
       { left: "la lucha libre", right: "México" },
       { left: "el tejo", right: "Colombia" },
       { left: "la pelota vasca", right: "España" },
     ],
-    explanation: "Fútbol is big almost everywhere, but not everywhere is it number one.",
+    explanation: "Each of these is tied to one country. El pato, played on horseback, is Argentina's national sport. Fútbol is big almost everywhere, so it can't pin down one country.",
   },
   {
     id: "ctl-002",

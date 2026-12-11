@@ -33,12 +33,12 @@ const cultura2201DineroData = [
     prompt: "Empareja cada palabra de jerga con su país.",
     pairs: [
       { left: "la lana", right: "México" },
-      { left: "la plata", right: "Sudamérica" },
+      { left: "los reales", right: "Venezuela" },
       { left: "la pasta", right: "España" },
       { left: "la guita", right: "Argentina" },
       { left: "los chavos", right: "Puerto Rico" },
     ],
-    explanation: "Money slang.",
+    explanation: "Money slang, one country each. La plata also means money, but across most of Latin America, so it can't point to one place.",
   },
   {
     id: "dd18-004",

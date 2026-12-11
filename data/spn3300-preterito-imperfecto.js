@@ -6,8 +6,8 @@ const spn3300PretImpData = [
     type: "matching",
     prompt: "Empareja cada uso con el tiempo.",
     pairs: [
-      { left: "acción completa con límites", right: "pretérito" },
-      { left: "descripción del fondo", right: "imperfecto" },
+      { left: "acción completa con límites", right: "pretérito: Viví allí tres años." },
+      { left: "descripción del fondo", right: "imperfecto: Hacía sol y la calle estaba vacía." },
       { left: "acción en progreso interrumpida", right: "imperfecto (la acción en curso)" },
       { left: "la acción que interrumpe", right: "pretérito (la interrupción)" },
       { left: "edad y hora en el pasado", right: "imperfecto: tenía, eran" },

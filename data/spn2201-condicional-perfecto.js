@@ -22,7 +22,7 @@ const spn2201CondPerfData = [
       { left: "Habría ahorrado más.", right: "I would have saved more." },
       { left: "Habré ahorrado más.", right: "I will have saved more." },
       { left: "Había ahorrado más.", right: "I had saved more." },
-      { left: "Hubiera ahorrado más… (si)", right: "If I had saved more…" },
+      { left: "Si hubiera ahorrado más…", right: null },
       { left: "He ahorrado más.", right: "I have saved more." },
     ],
     explanation: "Five haber forms, five meanings.",

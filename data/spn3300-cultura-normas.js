@@ -19,7 +19,7 @@ const spn3300NormasData = [
     type: "matching",
     prompt: "Empareja cada rasgo con la región donde es típico.",
     pairs: [
-      { left: "«vosotros tenéis»", right: "España" },
+      { left: "«Yo me shamo Ana» (ll como «sh»)", right: "Buenos Aires y Montevideo" },
       { left: "«¿Qué tú quieres?»", right: "el Caribe" },
       { left: "«¿Cómo estái?»", right: "Chile" },
       { left: "«¿Vos querés café?»", right: "Nicaragua, Honduras, El Salvador y Costa Rica" },

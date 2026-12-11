@@ -6,7 +6,7 @@ const spn3300AcentoData = [
     type: "matching",
     prompt: "Empareja cada palabra con su tipo.",
     pairs: [
-      { left: "canción", right: "aguda" },
+      { left: "canción", right: "aguda con tilde" },
       { left: "árbol", right: "llana" },
       { left: "música", right: "esdrújula" },
       { left: "dígamelo", right: "sobresdrújula" },

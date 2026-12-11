@@ -23,7 +23,7 @@ const spn3234FloresData = [
       { left: "niños que bajan como la lava", right: "el símil" },
       { left: "el país verde que es más rojo", right: "la antítesis" },
       { left: "versos casi sin puntuación", right: "el flujo de conciencia" },
-      { left: "el volcán que mata y da vida", right: "el arquetipo" },
+      { left: "Chac y Tlaloc, que «no han muerto»", right: "la alusión mitológica" },
     ],
     explanation: "Devices in the poem.",
   },

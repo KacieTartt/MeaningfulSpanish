@@ -48,7 +48,7 @@ const spn3234VocabRegionalData = [
       { left: "la heladera", right: "Argentina y Uruguay" },
       { left: "la nevera", right: "España" },
       { left: "el refri", right: "México" },
-      { left: "el frigorífico", right: "España, también" },
+      { left: "la refrigeradora", right: "Perú y Centroamérica" },
       { left: "el refrigerador", right: "en muchos países" },
     ],
     explanation: "One appliance, many names.",

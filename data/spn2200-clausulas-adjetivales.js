@@ -6,8 +6,8 @@ const spn2200ClausulasAdjData = [
     type: "matching",
     prompt: "Empareja cada frase con el modo correcto.",
     pairs: [
-      { left: "Busco un gimnasio que…", right: "esté cerca (subjuntivo)" },
-      { left: "Voy a un gimnasio que…", right: "está cerca (indicativo)" },
+      { left: "Busco un gimnasio que…", right: "abra las 24 horas (subjuntivo)" },
+      { left: "Voy a un gimnasio que…", right: "abre las 24 horas (indicativo)" },
       { left: "No hay nadie que…", right: "sepa nadar (subjuntivo)" },
       { left: "Conozco a alguien que…", right: "sabe nadar (indicativo)" },
       { left: "¿Hay una clase que…", right: "empiece a las seis? (subjuntivo)" },

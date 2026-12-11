@@ -7,12 +7,12 @@ const cultura2200BienData = [
     prompt: "Empareja cada alimento con su origen.",
     pairs: [
       { left: "la quinua", right: "los Andes" },
-      { left: "la chía", right: "México y Centroamérica" },
+      { left: "el arroz", right: "Asia" },
       { left: "el aceite de oliva", right: "España y el Mediterráneo" },
       { left: "el aguacate", right: "México" },
-      { left: "el amaranto", right: "Mesoamérica" },
+      { left: "el café", right: "África (Etiopía)" },
     ],
-    explanation: "Healthy foods with deep roots.",
+    explanation: "Healthy foods with deep roots. Quinoa comes from the Andes and the avocado from Mexico; rice came from Asia and coffee from Ethiopia.",
   },
   {
     id: "cb14-002",

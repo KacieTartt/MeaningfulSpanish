@@ -22,7 +22,7 @@ const spn2201SiData = [
       { left: "Si llueve mañana,", right: "no iremos a la playa." },
       { left: "Si tuviera un millón,", right: "viajaría por el mundo." },
       { left: "Si hubiera estudiado,", right: "habría aprobado." },
-      { left: "Si tienes frío,", right: "ponte un suéter." },
+      { left: "Si tienes hambre,", right: "come algo." },
       { left: "Si el agua hierve,", right: "se convierte en vapor." },
     ],
     explanation: "Match the tenses.",

@@ -32,7 +32,7 @@ const spn2200ImpSubjData = [
     type: "matching",
     prompt: "Empareja cada frase con su uso.",
     pairs: [
-      { left: "Quería que vinieras.", right: "subjuntivo en el pasado" },
+      { left: "Quería que vinieras.", right: "deseo en el pasado" },
       { left: "Si tuviera tiempo, iría.", right: "situación hipotética" },
       { left: "Quisiera hablar con el gerente.", right: "petición cortés" },
       { left: "Ojalá supiera la respuesta.", right: "deseo imposible ahora" },

@@ -58,7 +58,7 @@ const spn3234RepasoGeneralData = [
     type: "matching",
     prompt: "Empareja cada recurso con su lectura.",
     pairs: [
-      { left: "la prefiguración", right: "«Los rivales y el juez»" },
+      { left: "la moraleja", right: null },
       { left: "el eufemismo", right: "«La última danza»" },
       { left: "la prolepsis", right: "«La casa de los espíritus»" },
       { left: "la antítesis", right: "el ensayo de Pérez Firmat" },

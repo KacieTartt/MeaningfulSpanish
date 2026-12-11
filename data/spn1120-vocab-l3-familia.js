@@ -47,8 +47,8 @@ const spn1120VocabL3Data = [
     pairs: [
       { left: "pelirrojo", right: "red-haired" },
       { left: "rubio", right: "blond" },
-      { left: "moreno", right: "brunet / dark-haired" },
-      { left: "castaño", right: "brown-haired" },
+      { left: "moreno", right: "dark-haired or dark-skinned" },
+      { left: "castaño", right: "chestnut, light brown (hair)" },
       { left: "delgado", right: "thin" },
     ],
     explanation: "Hair and build.",

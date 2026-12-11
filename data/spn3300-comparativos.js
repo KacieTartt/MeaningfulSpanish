@@ -6,11 +6,11 @@ const spn3300ComparData = [
     type: "matching",
     prompt: "Empareja cada adjetivo con su comparativo irregular.",
     pairs: [
-      { left: "bueno", right: "mejor" },
+      { left: "bueno", right: "mejor (adjetivo: un libro mejor)" },
       { left: "malo", right: "peor" },
       { left: "viejo (personas)", right: "mayor" },
       { left: "joven", right: "menor" },
-      { left: "bien (adverbio)", right: "mejor que" },
+      { left: "bien (adverbio)", right: "mejor (adverbio: canta mejor)" },
     ],
     explanation: "Irregulars.",
   },
